@@ -183,7 +183,7 @@
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/420Dasher/Dashs-Plugins/main/plugins/AethernetAssist/icon.png",
                 "RepoUrl": "https://github.com/420Dasher/DAH-LocalTrackSupport",
-                "LastUpdate": 1795903976,
+                "LastUpdate": 1796047821,
                 "is_ai_attributed": true
             },
             {
@@ -207,7 +207,7 @@
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/420Dasher/Dashs-Plugins/main/DashsMarketBoardFork/images/icon.png",
                 "RepoUrl": "https://github.com/420Dasher/Dashs-Plugins",
-                "LastUpdate": 1795903976
+                "LastUpdate": 1796047821
             },
             {
                 "Author": "Dash + AI",
@@ -224,7 +224,7 @@
                 "Author": "Dash + AI",
                 "Name": "QuickSynthSpam",
                 "InternalName": "QuickSynthSpam",
-                "AssemblyVersion": "0.1.0.0",
+                "AssemblyVersion": "0.1.1.0",
                 "Description": "Automatic Quick Synthesis chaining beyond 99 crafts, NQ-only crafting, material and progress tracking, and configurable equipped-gear self-repair.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/420Dasher/Dashs-Plugins/main/plugins/QuickSynthSpam/icon.png",
@@ -241,7 +241,7 @@
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/420Dasher/Dashs-Plugins/main/plugins/RetainerUndercut/icon.png",
                 "RepoUrl": "https://github.com/420Dasher/Dashs-Plugins/tree/testing/RetainerUndercut",
-                "LastUpdate": 1792104837,
+                "LastUpdate": 1796047795,
                 "is_ai_attributed": true
             },
             {
@@ -253,7 +253,7 @@
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/420Dasher/Dashs-Plugins/main/SpotifyTrackHonorific/images/icon.png",
                 "RepoUrl": "https://github.com/420Dasher/Dashs-Plugins/tree/testing/SpotifyTrackHonorific",
-                "LastUpdate": 1792927688,
+                "LastUpdate": 1796033694,
                 "is_ai_attributed": true
             }
         ]
@@ -325,7 +325,7 @@
                 "Author": "Dash + AI",
                 "Name": "QuickSynthSpam",
                 "InternalName": "QuickSynthSpam",
-                "AssemblyVersion": "0.1.0.0",
+                "AssemblyVersion": "0.1.1.0",
                 "Description": "Automatic Quick Synthesis chaining beyond 99 crafts, NQ-only crafting, material and progress tracking, and configurable equipped-gear self-repair.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/420Dasher/Dashs-Plugins/main/plugins/QuickSynthSpam/icon.png",
@@ -342,7 +342,7 @@
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/420Dasher/Dashs-Plugins/main/plugins/RetainerUndercut/icon.png",
                 "RepoUrl": "https://github.com/420Dasher/Dashs-Plugins/tree/testing/RetainerUndercut",
-                "LastUpdate": 1792104837,
+                "LastUpdate": 1796047795,
                 "is_ai_attributed": true
             },
             {
@@ -354,7 +354,7 @@
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/420Dasher/Dashs-Plugins/main/SpotifyTrackHonorific/images/icon.png",
                 "RepoUrl": "https://github.com/420Dasher/Dashs-Plugins/tree/testing/SpotifyTrackHonorific",
-                "LastUpdate": 1792927688,
+                "LastUpdate": 1796033694,
                 "is_ai_attributed": true
             }
         ]
@@ -2569,12 +2569,12 @@
                 "Author": "alizea1337",
                 "Name": "Provenance",
                 "InternalName": "Provenance",
-                "AssemblyVersion": "0.29.0.0",
+                "AssemblyVersion": "0.30.0.0",
                 "Description": "Provenance takes a Teamcraft list (link, copied text or import string) or items you pick in its recipe browser, works out every material down to the crystals, then gets everything and crafts it in one run: items from your retainers, master books and folklore tomes from scrip exchanges (earning the scrips with collectables when needed), vendors, monster drops with a basic combo, gathering through GatherBuddy Reborn including timed nodes, and crafting with Raphael rotations. No market board. Requires GatherBuddy Reborn and vnavmesh (AutoHook for fishing). Open /provenance to get started.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/alizea1337/DalamudPlugins/main/plugins/Provenance/images/icon.png",
                 "RepoUrl": "https://github.com/alizea1337/DalamudPlugins",
-                "LastUpdate": 1795989125
+                "LastUpdate": 1796043307
             }
         ]
     },
@@ -2697,6 +2697,25 @@
                 "DalamudApiLevel": 15,
                 "RepoUrl": "https://github.com/alphaziod/sayabar",
                 "LastUpdate": 1795964653,
+                "is_ai_attributed": true
+            }
+        ]
+    },
+    {
+        "repo_developer_name": "alphaziod",
+        "repo_url": "https://raw.githubusercontent.com/alphaziod/sayalangue/main/repo.json",
+        "repo_source_url": "https://github.com/alphaziod/sayalangue",
+        "repo_name": "sayalangue",
+        "plugins": [
+            {
+                "Author": "saya",
+                "Name": "SayaLangue",
+                "InternalName": "SayaLangue",
+                "AssemblyVersion": "1.1.0.0",
+                "Description": "Four J / E / D / F buttons inside the ChatTwo window pick the language of what you send: your messages are translated before they leave, in the right channel (F = French, no translation). Messages other players write in another language are shown once, already translated, with the original language, e.g. [EN]. If a translation fails, nothing is sent. Commands, tells and emotes are never touched. Interface in English, French, German and Japanese. Type /sayalangue.",
+                "DalamudApiLevel": 15,
+                "RepoUrl": "https://github.com/alphaziod/sayalangue",
+                "LastUpdate": 1796043790,
                 "is_ai_attributed": true
             }
         ]
@@ -4577,17 +4596,6 @@
                 "LastUpdate": 1777517245
             },
             {
-                "Author": "Loskh",
-                "Name": "DCTravelerX",
-                "InternalName": "DCTravelerX",
-                "AssemblyVersion": "0.3.5.0",
-                "Description": "在选择角色界面, 右键对应角色, 即可进行超域旅行\n需要使用 XIVLauncherCN 启动游戏, 不支持 WeGame 端",
-                "DalamudApiLevel": 15,
-                "IconUrl": "https://raw.githubusercontent.com/Dalamud-DailyRoutines/DCTraveler/master/Resources/icon.png",
-                "RepoUrl": "https://github.com/Dalamud-DailyRoutines/DCTraveler",
-                "LastUpdate": 1790694297
-            },
-            {
                 "Author": "AtmoOmen",
                 "Name": "EdgeTTS.Dalamud",
                 "InternalName": "EdgeTTS.Dalamud",
@@ -4644,12 +4652,12 @@
                 "Author": "AtmoOmen",
                 "Name": "Untarnished Heart",
                 "InternalName": "UntarnishedHeart",
-                "AssemblyVersion": "1.1.5.0",
+                "AssemblyVersion": "1.1.6.0",
                 "Description": "自动化 T 职副本场次成就刷取工具\n注意: 副本战斗需要自行使用其他插件解决",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/AtmoOmen/UntarnishedHeart/main/Resources/icon.png",
                 "RepoUrl": "https://github.com/AtmoOmen/UntarnishedHeart",
-                "LastUpdate": 1794302610,
+                "LastUpdate": 1796041340,
                 "is_ai_attributed": true
             },
             {
@@ -5239,7 +5247,7 @@
                 "Author": "The Combat Reborn Team",
                 "Name": "Rotation Solver Reborn (Benji)",
                 "InternalName": "RotationSolver",
-                "AssemblyVersion": "7.5.8.1413",
+                "AssemblyVersion": "7.5.8.1418",
                 "Description": "Analyses combat information every frame and finds the best action.\n\nThis means almost all the information available in one frame in combat, including the status of all players in the party, the status of any hostile targets, skill cooldowns, the MP and HP of characters, the location of characters, casting status of the hostile target, combo, combat duration, player level, etc.\nThen, it will highlight the best action on the hot bar, or help you to click on it.\nIt is designed for `general combat`, not for savage or ultimate. Use it carefully.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/RSR_Icon.png",
@@ -7302,6 +7310,26 @@
         ]
     },
     {
+        "repo_developer_name": "Cirelion",
+        "repo_url": "https://raw.githubusercontent.com/Cirelion/Pseudonym/main/repo.json",
+        "repo_source_url": "https://github.com/Cirelion/Pseudonym",
+        "repo_name": "Pseudonym",
+        "plugins": [
+            {
+                "Author": "Cirelion",
+                "Name": "Pseudonym",
+                "InternalName": "Pseudonym",
+                "AssemblyVersion": "1.0.0.0",
+                "Description": "Replaces your own character name in nameplates, windows, chat and toasts with a name you pick. Only the visible text is changed: colours, links and icons in game text stay intact. Purely client-side; other players see nothing different.",
+                "DalamudApiLevel": 15,
+                "IconUrl": "https://raw.githubusercontent.com/Cirelion/Pseudonym/main/images/icon.png",
+                "RepoUrl": "https://github.com/Cirelion/Pseudonym",
+                "LastUpdate": 1796047546,
+                "is_ai_attributed": true
+            }
+        ]
+    },
+    {
         "repo_developer_name": "Clair-songs",
         "repo_url": "https://raw.githubusercontent.com/Clair-songs/StremioRemote-plugins/main/pluginmaster.json",
         "repo_source_url": "https://github.com/Clair-songs/StremioRemote-plugins",
@@ -8237,7 +8265,7 @@
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://puni.sh/api/plugins/icon/94",
                 "RepoUrl": "https://github.com/PunishXIV/Questionable",
-                "LastUpdate": 1795907949,
+                "LastUpdate": 1796043953,
                 "is_ai_attributed": true
             },
             {
@@ -8248,7 +8276,7 @@
                 "Description": "장비세트 구성을 최적화 해주는 장비세트 매니저입니다.\n한번의 명령어 입력으로 장비세트의 구성을 최적화 할 수 있습니다.\n직업별 아이템 레벨 범위 제한 옵션 추가.",
                 "DalamudApiLevel": 15,
                 "RepoUrl": "https://github.com/NightmareXIV/Stylist",
-                "LastUpdate": 1777528467
+                "LastUpdate": 1796030512
             },
             {
                 "Author": "veyn, AtmoOmen",
@@ -8260,6 +8288,17 @@
                 "IconUrl": "https://raw.githubusercontent.com/AtmoOmen/ffxiv_navmesh-cn/CN/Resources/icon2.png",
                 "RepoUrl": "https://github.com/AtmoOmen/ffxiv_navmesh-cn",
                 "LastUpdate": 1795692211
+            },
+            {
+                "Author": "Team Wrath",
+                "Name": "Wrath Combo (보즈야 전 역할)",
+                "InternalName": "WrathCombo",
+                "AssemblyVersion": "101.0.4.2803",
+                "Description": "Turns one action into many! Similar to how PvP actions work, we take an action and build a whole combo out of it. Sometimes it's as simple as a 1-2-3 combo, other times it's a full job rotation. Either way, you'll find something suited for your rotation needs.\n\npuni.sh의 Wrath Combo 1.0.4.28에서 보즈야 기술 로직의 역할 판정과 델루브룸 레기나이 지역 판정을 고쳐 '보즈야 탱커' 옵션이 힐러·딜러에도 적용되게 했고(옵션 이름: 보즈야 (모든 역할)), 버전 번호를 101.0.4.2803으로 올렸습니다.\n원본이 업데이트되면 자동으로 따라 올라갑니다. 원본 소스: https://github.com/PunishXIV/WrathCombo (BSD-3-Clause)",
+                "DalamudApiLevel": 15,
+                "IconUrl": "https://puni.sh/api/plugins/icon/60",
+                "RepoUrl": "https://github.com/PunishXIV/WrathCombo",
+                "LastUpdate": 1796045066
             }
         ]
     },
@@ -11695,11 +11734,11 @@
                 "Author": "Eros",
                 "Name": "ErosPlugin",
                 "InternalName": "ErosPlugin",
-                "AssemblyVersion": "0.7.1.0",
+                "AssemblyVersion": "0.7.2.0",
                 "Description": "桌面宠物插件：三种落点、帧动画、可下载与导入素材包。附带自绘界面与日间/夜间主题。",
                 "DalamudApiLevel": 15,
                 "RepoUrl": "https://github.com/Eros001377/ErosPet-Releases",
-                "LastUpdate": 1796020119
+                "LastUpdate": 1796026291
             }
         ]
     },
@@ -12075,11 +12114,12 @@
                 "Author": "Jesstify",
                 "Name": "AetherScribe",
                 "InternalName": "AetherScribe",
-                "AssemblyVersion": "1.17.1.0",
+                "AssemblyVersion": "1.19.1.0",
                 "Description": "A roleplay writing studio for Final Fantasy XIV. Draft and format chat messages, split long posts into game-ready chunks, check spelling, explore synonyms, and send prepared messages to the selected chat channel.",
                 "DalamudApiLevel": 15,
+                "IconUrl": "https://raw.githubusercontent.com/Eurekarp/AetherScribe/main/images/icon.png",
                 "RepoUrl": "https://github.com/Eurekarp/AetherScribe",
-                "LastUpdate": 1795790197
+                "LastUpdate": 1796048047
             }
         ]
     },
@@ -13693,6 +13733,25 @@
                 "DalamudApiLevel": 15,
                 "RepoUrl": "https://github.com/GayPotatoEmma/botw-quest-banner",
                 "LastUpdate": 1788887461
+            }
+        ]
+    },
+    {
+        "repo_developer_name": "GearlightXIV",
+        "repo_url": "https://raw.githubusercontent.com/GearlightXIV/Gearlight/main/repo.json",
+        "repo_source_url": "https://github.com/GearlightXIV/Gearlight",
+        "repo_name": "Gearlight",
+        "plugins": [
+            {
+                "Author": "SyntheticG",
+                "Name": "Gearlight",
+                "InternalName": "Gearlight",
+                "AssemblyVersion": "0.1.4.0",
+                "Description": "A 3D character and armory viewer inspired by modern RPG showcases.\n\n- Preview and equip gearsets in real time, with linked Glamour Plates.\n- Pose your character: portrait poses, emotes, facial expressions and custom .pose files (Brio / Ktisis / Anamnesis).\n- Lighting and camera presets, region artwork backdrops, saved scenes per job and stage undo (Ctrl+Z).\n- PHOTO button: saves a high-resolution PNG of the character without the UI.\n- Dye preview on the 3D stage, try items on the stage, and open the game's dye window for the real thing.\n- BiS tracking (The Balance / XivGear / Etro): stat comparison with what you wear and where you already own each piece.\n- Materia, extraction and repair panels, gear-care warnings, profile and allied society reputation.\n- Native supersampling for jaggy-free characters. Works with Penumbra, Glamourer, Customize+ and Honorific.\n\nOpen with /gearlight; /gearlight <job> opens straight on a job. Optional keyboard shortcut (Alt+C by default) in Settings. UI in English, Japanese, German, French and Brazilian Portuguese.",
+                "DalamudApiLevel": 15,
+                "IconUrl": "https://raw.githubusercontent.com/GearlightXIV/Gearlight/main/images/icon.png",
+                "RepoUrl": "https://github.com/GearlightXIV/Gearlight",
+                "LastUpdate": 1796047180
             }
         ]
     },
@@ -16125,11 +16184,11 @@
                 "Author": "SaMo (PvpStats) / FLStatsPlus contributors",
                 "Name": "FLStats Plus",
                 "InternalName": "FLStatsPlus",
-                "AssemblyVersion": "0.4.1.0",
+                "AssemblyVersion": "0.4.3.0",
                 "Description": "Fork of PvP Tracker (PvpStats) by SaMo. Records Crystalline Conflict, Frontline and Rival Wings match history and stats, adds a Frontline personal combat log (every skill you hit with and every hit you took) and exports matches and history to self-contained HTML reports, JSON and CSV.",
                 "DalamudApiLevel": 15,
                 "RepoUrl": "https://github.com/InterestingNet/FLStatsPlus",
-                "LastUpdate": 1796017585,
+                "LastUpdate": 1796030016,
                 "is_ai_attributed": true
             }
         ]
@@ -17243,12 +17302,12 @@
                 "Author": "jFray",
                 "Name": "EchoMix (Linux)",
                 "InternalName": "EchoMixLinux.Plugin",
-                "AssemblyVersion": "2.0.2",
+                "AssemblyVersion": "2.0.2.1",
                 "Description": "The Linux build of EchoMix. Same relay, same DJ profiles, same live shows as the Windows version - but the audio engine is a native Linux binary talking straight to PipeWire/PulseAudio instead of running through Wine's emulated audio. An interactive DJ deck with live mixing tools, custom playlists, and a synced listener mode with an audio visualizer.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/jfraygit/Echo-Linux/main/icon.png",
                 "RepoUrl": "https://echoxiv.com",
-                "LastUpdate": 1796015904,
+                "LastUpdate": 1796026950,
                 "is_ai_attributed": true
             }
         ]
@@ -19779,15 +19838,36 @@
         "repo_name": "AlxBag",
         "plugins": [
             {
-                "Author": "AlxBag contributors",
-                "Name": "AlxBag",
-                "InternalName": "AlxBag",
-                "AssemblyVersion": "2.0.0.0",
-                "Description": "A unified inventory view with categories, search, favorites, custom rules, pinned items, multiple layouts, and Retainer inventory support.",
+                "Author": "SphereBag contributors",
+                "Name": "SphereBag",
+                "InternalName": "SphereBag",
+                "AssemblyVersion": "2.0.0.1",
+                "Description": "Categorized inventory, Retainer and Saddlebag windows with independent layouts, custom category rules, and a configurable currency footer.",
                 "DalamudApiLevel": 15,
-                "IconUrl": "https://raw.githubusercontent.com/Kichiro42/AlxBag/main/assets/alxbag-icon.png",
-                "RepoUrl": "https://github.com/Kichiro42/AlxBag",
-                "LastUpdate": 1796002070
+                "IconUrl": "https://raw.githubusercontent.com/Kichiro42/SphereBag/main/assets/spherebag-icon.png",
+                "RepoUrl": "https://github.com/Kichiro42/SphereBag",
+                "LastUpdate": 1796035600,
+                "is_ai_attributed": true
+            }
+        ]
+    },
+    {
+        "repo_developer_name": "Kichiro42",
+        "repo_url": "https://raw.githubusercontent.com/Kichiro42/SphereBag/main/pluginmaster.json",
+        "repo_source_url": "https://github.com/Kichiro42/SphereBag",
+        "repo_name": "SphereBag",
+        "plugins": [
+            {
+                "Author": "SphereBag contributors",
+                "Name": "SphereBag",
+                "InternalName": "SphereBag",
+                "AssemblyVersion": "2.0.0.1",
+                "Description": "Categorized inventory, Retainer and Saddlebag windows with independent layouts, custom category rules, and a configurable currency footer.",
+                "DalamudApiLevel": 15,
+                "IconUrl": "https://raw.githubusercontent.com/Kichiro42/SphereBag/main/assets/spherebag-icon.png",
+                "RepoUrl": "https://github.com/Kichiro42/SphereBag",
+                "LastUpdate": 1796035600,
+                "is_ai_attributed": true
             }
         ]
     },
@@ -20635,12 +20715,12 @@
                 "Author": "konvarec",
                 "Name": "HuntPad",
                 "InternalName": "HuntPad",
-                "AssemblyVersion": "0.4.2.1",
+                "AssemblyVersion": "0.4.2.6",
                 "Description": "HuntPad is a companion for FFXIV hunt activity. It maps nearby players, mobs, and FATEs; records risky-mob spawn points; and provides S-rank trigger counters. Open it with /huntpad. A distribution access key is required before first use.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/konvarec/HuntPadCustomRepo/main/images/huntpad-v2.png",
                 "RepoUrl": "https://github.com/konvarec/HuntPadCustomRepo",
-                "LastUpdate": 1795968813
+                "LastUpdate": 1796029728
             }
         ]
     },
@@ -20654,12 +20734,12 @@
                 "Author": "konvarec",
                 "Name": "HuntVoidWatcher",
                 "InternalName": "HuntVoidWatcher",
-                "AssemblyVersion": "0.7.1.0",
+                "AssemblyVersion": "0.7.1.1",
                 "Description": "Synchronizes active character world/area status to a shared spreadsheet for S-rank hunt observation.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/konvarec/HuntVoidWatcherCustomRepo/main/HuntVoidWatcher/images/icon_64.png",
                 "RepoUrl": "https://github.com/konvarec/HuntVoidWatcherCustomRepo",
-                "LastUpdate": 1795965975
+                "LastUpdate": 1796030992
             }
         ]
     },
@@ -20673,12 +20753,12 @@
                 "Author": "konvarec",
                 "Name": "HuntPad",
                 "InternalName": "HuntPad",
-                "AssemblyVersion": "0.4.2.1",
+                "AssemblyVersion": "0.4.2.6",
                 "Description": "HuntPad is a companion for FFXIV hunt activity. It maps nearby players, mobs, and FATEs; records risky-mob spawn points; and provides S-rank trigger counters. Open it with /huntpad. A distribution access key is required before first use.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/konvarec/HuntPadCustomRepo/main/images/huntpad-v2.png",
                 "RepoUrl": "https://github.com/konvarec/HuntPadCustomRepo",
-                "LastUpdate": 1795968862
+                "LastUpdate": 1796029807
             }
         ]
     },
@@ -20985,6 +21065,17 @@
                 "IconUrl": "https://raw.githubusercontent.com/kuchris/xivaichat/main/images/icon.png",
                 "RepoUrl": "https://github.com/kuchris/xivaichat",
                 "LastUpdate": 1790415319
+            },
+            {
+                "Author": "kuchris",
+                "Name": "XivLanguage",
+                "InternalName": "XivLanguage",
+                "AssemblyVersion": "0.1.3.0",
+                "Description": "Set your reported JEDF language with /xivlang while keeping your existing game localization.",
+                "DalamudApiLevel": 15,
+                "IconUrl": "https://raw.githubusercontent.com/kuchris/xivlanguage/0.1.3.0/images/icon.png",
+                "RepoUrl": "https://github.com/kuchris/xivlanguage",
+                "LastUpdate": 1796035705
             },
             {
                 "Author": "kuchris",
@@ -21731,12 +21822,12 @@
                 "Author": "Aki",
                 "Name": "StockTracker",
                 "InternalName": "StockTracker",
-                "AssemblyVersion": "0.8.0.0",
+                "AssemblyVersion": "0.9.6.0",
                 "Description": "Maintain one or more named lists of items you craft and sell, each with a target stock quantity. StockTracker watches the item's total market listing quantity across all of your retainers combined (via Allagan Tools, if installed) and automatically builds a 'needs recraft' list whenever a tracked item's total stock drops below its target - clearing it again once you restock. Optionally adds a right-click entry to the Crafting Log to add the selected recipe straight to a list (toggle in Settings). Export the needs-recraft list straight to Artisan's crafting list format via the clipboard. Commands: /stocktracker, /st. Requires Allagan Tools (InventoryTools).",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/Landelor/StockTracker/master/images/icon.png",
                 "RepoUrl": "https://github.com/Landelor/StockTracker",
-                "LastUpdate": 1795832775
+                "LastUpdate": 1796047200
             }
         ]
     },
@@ -22531,11 +22622,11 @@
                 "Author": "Lieng-ui",
                 "Name": "UmadLab",
                 "InternalName": "UmadLab",
-                "AssemblyVersion": "0.2.1.0",
+                "AssemblyVersion": "0.2.2.0",
                 "Description": "AnoMech 的分支版本（AGPL-3.0，原作者 Anomek）。针对绝妖星做了 P1–P5 场景串联，补充 AnoMech 所有未收录的机制，使 AI 队友采取国服野队走位，可在串联器配置倒计时，自动存档/读档。 Spawns fake party members and bosses client-side so you can practice raid mechanics without a full party.",
                 "DalamudApiLevel": 15,
                 "RepoUrl": "https://github.com/Lieng-ui/UmadLab",
-                "LastUpdate": 1795945077,
+                "LastUpdate": 1796042291,
                 "is_ai_attributed": true
             }
         ]
@@ -22746,12 +22837,12 @@
                 "Author": "Luci",
                 "Name": "Universal Mod Converter",
                 "InternalName": "UniversalModConverter",
-                "AssemblyVersion": "1.6.2.0",
+                "AssemblyVersion": "1.6.3.0",
                 "Description": "Convert gear, facewear, hair, face, tail and Viera-ear assets in Penumbra mods to other items, slots and races, swap idle and emote animations (optionally as an option group of idle slots), retarget animations to other races, and merge two modpacks into one. Supports the Penumbra 1.7+ mod format, retargets game paths, model/material references and metadata, previews every change, and can revert conversions.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/link-0402/Universal-Mod-Converter/main/images/icon.png",
                 "RepoUrl": "https://github.com/link-0402/Universal-Mod-Converter",
-                "LastUpdate": 1795643028,
+                "LastUpdate": 1796041456,
                 "is_ai_attributed": true
             },
             {
@@ -22763,7 +22854,8 @@
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/link-0402/WindowResizePlus/main/WindowResizePlus/images/icon.png",
                 "RepoUrl": "https://github.com/link-0402/WindowResizePlus",
-                "LastUpdate": 1793584867
+                "LastUpdate": 1796041843,
+                "is_ai_attributed": true
             }
         ]
     },
@@ -23313,11 +23405,11 @@
                 "Author": "Lo017",
                 "Name": "TreasureLedger",
                 "InternalName": "TreasureLedger",
-                "AssemblyVersion": "0.7.2.3",
+                "AssemblyVersion": "0.7.2.4",
                 "Description": "“这是第几图了？” “不到啊。”\n\n你的挖宝一站式解决方案。用于记录挖宝掉落、进洞次数、宝库层数、下底次数，并辅助你计算工资。支持自定义图数、底薪、物品、奖金，并可选 T 位奖金和挂件收费选项。\n\n此外整合了解读宝图时的标记、挖宝会计触发器的分配提醒（支持冰冰冰）、保送提醒和选门助手等功能。支持自定义发送频道和发送内容，让你挖宝时就算当了甩手掌柜也不会把账本造个稀碎。",
                 "DalamudApiLevel": 15,
                 "RepoUrl": "https://github.com/Lo017/TreasureLedger",
-                "LastUpdate": 1796021835
+                "LastUpdate": 1796037563
             }
         ]
     },
@@ -26467,11 +26559,11 @@
                 "Author": "Muse",
                 "Name": "Muse Status Exporter",
                 "InternalName": "MuseStatusExporter",
-                "AssemblyVersion": "1.28.0.0",
+                "AssemblyVersion": "1.29.5.0",
                 "Description": "Exports the logged-in character's job/class levels, Cosmic Exploration progress, gearsets, equipped items, currencies, inventory, retainers, Grand Company supply requests, housing visits, main scenario progress and shared FATE progress to per-character JSON files; records incoming tells; applies plugin configuration files sent by Muse (config downlink); keeps the Halone Earring equipped while leveling. Every feature can be toggled in the plugin's settings window. Since v1.13.0 the snapshot also includes the chocobo companion (buddy) name, rank, EXP and level-up readiness.",
                 "DalamudApiLevel": 15,
                 "RepoUrl": "https://github.com/mippipi/MuseDalamudPlugins",
-                "LastUpdate": 1795916147
+                "LastUpdate": 1796046313
             }
         ]
     },
@@ -26864,11 +26956,11 @@
                 "Author": "Mobeilan",
                 "Name": "收艇队列",
                 "InternalName": "SubmarineQueue",
-                "AssemblyVersion": "1.2.2.0",
+                "AssemblyVersion": "1.2.3.0",
                 "Description": "纯AI制作 调用dr收艇模块一键收取可选取的同账号下不同角色艇房的小工具",
                 "DalamudApiLevel": 15,
                 "RepoUrl": "https://github.com/Mobeilan/dalamudplugins",
-                "LastUpdate": 1796008480,
+                "LastUpdate": 1796036092,
                 "is_ai_attributed": true
             }
         ]
@@ -26939,12 +27031,12 @@
                 "Author": "Momikk",
                 "Name": "回收之王 RecycleKing",
                 "InternalName": "RecycleKing",
-                "AssemblyVersion": "0.1.7.0",
+                "AssemblyVersion": "0.1.7.1",
                 "Description": "使用游戏原生 UI 管理回收物品清单，按拼音排序，NQ/HQ 视为同一物品。出售界面中背包显示“废品回收”，交易繁忙时暂时禁用，点击批量出售普通背包中的清单物品；再次点击可停止。清单通过插件设置或 /rking 打开。清单物品显示粉色遮罩与 X，优先于压价之王的蓝框；支持隐藏 AutoRetainer 军票悬浮框及显示稀有品品级。",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/Momikk/RecycleKing/main/images/icon.png",
                 "RepoUrl": "https://github.com/Momikk/RecycleKing",
-                "LastUpdate": 1795194466
+                "LastUpdate": 1796043940
             },
             {
                 "Author": "Momikk",
@@ -26999,12 +27091,12 @@
                 "Author": "Momikk",
                 "Name": "回收之王 RecycleKing",
                 "InternalName": "RecycleKing",
-                "AssemblyVersion": "0.1.7.0",
+                "AssemblyVersion": "0.1.7.1",
                 "Description": "使用游戏原生 UI 管理回收物品清单，按拼音排序，NQ/HQ 视为同一物品。出售界面中背包显示“废品回收”，交易繁忙时暂时禁用，点击批量出售普通背包中的清单物品；再次点击可停止。清单通过插件设置或 /rking 打开。清单物品显示粉色遮罩与 X，优先于压价之王的蓝框；支持隐藏 AutoRetainer 军票悬浮框及显示稀有品品级。",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/Momikk/RecycleKing/main/images/icon.png",
                 "RepoUrl": "https://github.com/Momikk/RecycleKing",
-                "LastUpdate": 1795194445
+                "LastUpdate": 1796043918
             }
         ]
     },
@@ -29137,7 +29229,7 @@
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/NightmareXIV/Lifestream/main/Lifestream/images/icon.png",
                 "RepoUrl": "https://github.com/NightmareXIV/Lifestream",
-                "LastUpdate": 1794305249
+                "LastUpdate": 1794966147
             },
             {
                 "Author": "NightmareXIV, Marulu, StreetRat",
@@ -29200,7 +29292,7 @@
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/NightmareXIV/Stylist/main/Stylist/images/icon.png",
                 "RepoUrl": "https://github.com/NightmareXIV/Stylist",
-                "LastUpdate": 1777528467
+                "LastUpdate": 1796030512
             },
             {
                 "Author": "NightmareXIV",
@@ -30255,7 +30347,7 @@
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/Ottermandias/Glamourer/main/images/icon.png",
                 "RepoUrl": "https://github.com/noidontwantowork/Glamourer-SP",
-                "LastUpdate": 1795953263,
+                "LastUpdate": 1796043356,
                 "is_ai_attributed": true
             },
             {
@@ -30272,11 +30364,11 @@
                 "Author": "Noidontwantowork",
                 "Name": "Original Dialog Window",
                 "InternalName": "OriginalDialogWindow",
-                "AssemblyVersion": "0.1.0.0",
+                "AssemblyVersion": "0.2.0.0",
                 "Description": "生成一个只显示自身、不带任何功能的 FFXIV 原生对话框窗口。窗口不会被游戏原生的隐藏窗口键（Del）和关闭窗口键（Esc）关闭，可自由拖动到游戏画面之外，并可通过主界面按钮一键移回屏幕正中。",
                 "DalamudApiLevel": 15,
                 "RepoUrl": "https://github.com/noidontwantowork/OriginalDialogWindow",
-                "LastUpdate": 1794623048
+                "LastUpdate": 1796043283
             },
             {
                 "Author": "Noidontwantowork",
@@ -30316,7 +30408,7 @@
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/Ottermandias/Glamourer/main/images/icon.png",
                 "RepoUrl": "https://github.com/noidontwantowork/Glamourer-SP",
-                "LastUpdate": 1795953263,
+                "LastUpdate": 1796043356,
                 "is_ai_attributed": true
             },
             {
@@ -30333,11 +30425,11 @@
                 "Author": "Noidontwantowork",
                 "Name": "Original Dialog Window",
                 "InternalName": "OriginalDialogWindow",
-                "AssemblyVersion": "0.1.0.0",
+                "AssemblyVersion": "0.2.0.0",
                 "Description": "生成一个只显示自身、不带任何功能的 FFXIV 原生对话框窗口。窗口不会被游戏原生的隐藏窗口键（Del）和关闭窗口键（Esc）关闭，可自由拖动到游戏画面之外，并可通过主界面按钮一键移回屏幕正中。",
                 "DalamudApiLevel": 15,
                 "RepoUrl": "https://github.com/noidontwantowork/OriginalDialogWindow",
-                "LastUpdate": 1794623048
+                "LastUpdate": 1796043283
             },
             {
                 "Author": "Noidontwantowork",
@@ -31005,12 +31097,12 @@
                 "Author": "Faye, Kage",
                 "Name": "Better Occult Crescent & Chest Helper Interface",
                 "InternalName": "BOCCHI",
-                "AssemblyVersion": "4.4.0.0",
+                "AssemblyVersion": "4.4.0.2",
                 "Description": "BOCCHI is here to smooth out your Occult Crescent experience.\n- No more of that pesky 'walking' or 'finding chests'. That's for losers.\n- A cute little Fate and CE panel that'll tell you what rewards it gives AND help you automatically path to it, wowee.\n- An extre illegal 'illegal mode' for those of you that would rather be touching grass or playing a game with worthwhile content.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/OhKannaDuh/BOCCHI/master/assets/icon.png",
                 "RepoUrl": "https://github.com/OhKannaDuh/OccultCrescentHelper",
-                "LastUpdate": 1795981909
+                "LastUpdate": 1796047107
             }
         ]
     },
@@ -32916,11 +33008,11 @@
                 "Author": "platis",
                 "Name": "XIV.fm",
                 "InternalName": "XIV.fm",
-                "AssemblyVersion": "0.1.40.0",
+                "AssemblyVersion": "0.1.47.0",
                 "Description": "XIV.fm displays Last.fm listening presence on cards anchored above player nameplates.",
                 "DalamudApiLevel": 15,
                 "RepoUrl": "https://github.com/platis/XIV.fm",
-                "LastUpdate": 1795636125,
+                "LastUpdate": 1796048481,
                 "is_ai_attributed": true
             }
         ]
@@ -33607,12 +33699,12 @@
                 "Author": "psenxiv",
                 "Name": "Vista",
                 "InternalName": "Vista",
-                "AssemblyVersion": "0.15.0.1",
+                "AssemblyVersion": "0.16.0.1",
                 "Description": "Create smooth, cinematic camera paths in FFXIV, organise them into scenes, and play them back live.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/psenxiv/vista/main/images/icon.png",
                 "RepoUrl": "https://github.com/psenxiv/vista",
-                "LastUpdate": 1790855691,
+                "LastUpdate": 1796031962,
                 "is_ai_attributed": true
             }
         ]
@@ -33896,7 +33988,7 @@
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://puni.sh/api/plugins/icon/94",
                 "RepoUrl": "https://github.com/PunishXIV/Questionable",
-                "LastUpdate": 1795997456
+                "LastUpdate": 1796043953
             },
             {
                 "Author": "Taurenkey, Kage, NightmareXIV",
@@ -33929,7 +34021,7 @@
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://puni.sh/api/plugins/icon/60",
                 "RepoUrl": "https://github.com/PunishXIV/WrathCombo",
-                "LastUpdate": 1795972835
+                "LastUpdate": 1796045066
             },
             {
                 "Author": "daemitus, croizat",
@@ -34070,7 +34162,7 @@
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://puni.sh/api/plugins/icon/68",
                 "RepoUrl": "https://github.com/LeontopodiumNivale14/ChilledLeves",
-                "LastUpdate": 1794856435
+                "LastUpdate": 1796032796
             },
             {
                 "Author": "Ice",
@@ -34269,7 +34361,7 @@
                 "Author": "Knightmore",
                 "Name": "MappingTheRealm",
                 "InternalName": "MappingTheRealm",
-                "AssemblyVersion": "1.0.0.15",
+                "AssemblyVersion": "1.0.0.17",
                 "Description": "Mapping The Realm plans routes across FFXIV zones, using vnavmesh to find paths within each zone and linking them by walking, flying, ferry, teleport and other movement options. Pick a destination and find the shortest route.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://puni.sh/api/plugins/icon/189",
@@ -40061,12 +40153,12 @@
                 "Author": "ShiinaShiro7",
                 "Name": "MentorPal",
                 "InternalName": "MentorPal",
-                "AssemblyVersion": "1.0.0.0",
+                "AssemblyVersion": "1.0.0.1",
                 "Description": "那还说啥了，开导！",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/ShiinaShiro7/DalamudPlugins/main/plugins/MentorPal/icon.png",
                 "RepoUrl": "https://github.com/ShiinaShiro7/DalamudPlugins",
-                "LastUpdate": 1795904160
+                "LastUpdate": 1796045232
             },
             {
                 "Author": "Jukka, ShiinaShiro7",
@@ -41420,6 +41512,16 @@
             },
             {
                 "Author": "Solterax",
+                "Name": "Retainer Outfitter",
+                "InternalName": "RetainerOutfitter",
+                "AssemblyVersion": "0.1.5.0",
+                "Description": "Apply your shared gear preset to one retainer or an entire class or job from the retainer list. Collect completed ventures and optionally recall running ventures before equipping gear from your bags or Armoury Chest.",
+                "DalamudApiLevel": 15,
+                "RepoUrl": "https://github.com/Solterax/RetainerOutfitter",
+                "LastUpdate": 1796047310
+            },
+            {
+                "Author": "Solterax",
                 "Name": "Saddlebag Manager",
                 "InternalName": "SaddlebagManager",
                 "AssemblyVersion": "0.3.2.0",
@@ -41465,6 +41567,24 @@
                 "DalamudApiLevel": 15,
                 "RepoUrl": "https://github.com/Solterax/GearScout",
                 "LastUpdate": 1795826274
+            }
+        ]
+    },
+    {
+        "repo_developer_name": "Solterax",
+        "repo_url": "https://raw.githubusercontent.com/Solterax/RetainerOutfitter/main/pluginmaster.json",
+        "repo_source_url": "https://github.com/Solterax/RetainerOutfitter",
+        "repo_name": "RetainerOutfitter",
+        "plugins": [
+            {
+                "Author": "Solterax",
+                "Name": "Retainer Outfitter",
+                "InternalName": "RetainerOutfitter",
+                "AssemblyVersion": "0.1.5.0",
+                "Description": "Apply your shared gear preset to one retainer or an entire class or job from the retainer list. Collect completed ventures and optionally recall running ventures before equipping gear from your bags or Armoury Chest.",
+                "DalamudApiLevel": 15,
+                "RepoUrl": "https://github.com/Solterax/RetainerOutfitter",
+                "LastUpdate": 1796047305
             }
         ]
     },
@@ -47642,7 +47762,7 @@
                 "Author": "XeldarAlz",
                 "Name": "Aetherphone",
                 "InternalName": "Aetherphone",
-                "AssemblyVersion": "1.5.0.0",
+                "AssemblyVersion": "1.5.0.1",
                 "Description": "An in-game smartphone that puts everything you do into a single window: one device, endless things to do.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://aetherphone.net/assets/plugin-icon.png",
@@ -47848,11 +47968,11 @@
                 "Author": "XivHub",
                 "Name": "AutoPincher",
                 "InternalName": "AutoPincher",
-                "AssemblyVersion": "0.2.4.0",
+                "AssemblyVersion": "0.2.5.0",
                 "Description": "Repinches your retainer market listings by undercutting the cheapest live competitor by 1 gil. Reads each listing straight from game memory, clicks the in-game market board's Compare Prices to find the current cheapest offering, and sets your asking price to one below it (never below vendor value or above your own cheapest copy, and excluding your own retainers and housing mannequins as competitors). Runs locally; optional developer logging can send data to a server you configure. Adds an Auto Pinch button next to AutoRetainer's retainer-list controls and a /autopinch command for the open retainer. AutoRetainer is optional (used only to pause its automation during a pinch run).",
                 "DalamudApiLevel": 15,
                 "RepoUrl": "https://github.com/XivHub/AutoPincher",
-                "LastUpdate": 1795475560,
+                "LastUpdate": 1796033664,
                 "is_ai_attributed": true
             },
             {
