@@ -4927,12 +4927,12 @@
                 "Author": "azazev",
                 "Name": "SimBridge",
                 "InternalName": "AnoBossBridge",
-                "AssemblyVersion": "0.9.1.0",
+                "AssemblyVersion": "0.9.2.0",
                 "Description": "An experimental Dalamud compatibility plugin connecting AnoMech simulations with BossMod Reborn encounter modules. Requires both plugins.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/azazev/SimBridge/main/assets/icon.png",
                 "RepoUrl": "https://github.com/azazev/SimBridge",
-                "LastUpdate": 1795924569,
+                "LastUpdate": 1796100269,
                 "is_ai_attributed": true
             }
         ]
@@ -5245,23 +5245,23 @@
                 "Author": "The Combat Reborn Team",
                 "Name": "BossMod Reborn (Benji)",
                 "InternalName": "BossModReborn",
-                "AssemblyVersion": "7.5.8.1302",
+                "AssemblyVersion": "7.5.8.1400",
                 "Description": "A bunch of utilities to simplify boss mechanics",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/BMR_Icon.png",
                 "RepoUrl": "https://github.com/FFXIV-CombatReborn/BossmodReborn",
-                "LastUpdate": 1795917209
+                "LastUpdate": 1796093597
             },
             {
                 "Author": "The Combat Reborn Team",
                 "Name": "Rotation Solver Reborn (Benji)",
                 "InternalName": "RotationSolver",
-                "AssemblyVersion": "7.5.8.1421",
+                "AssemblyVersion": "7.5.8.1502",
                 "Description": "Analyses combat information every frame and finds the best action.\n\nThis means almost all the information available in one frame in combat, including the status of all players in the party, the status of any hostile targets, skill cooldowns, the MP and HP of characters, the location of characters, casting status of the hostile target, combo, combat duration, player level, etc.\nThen, it will highlight the best action on the hot bar, or help you to click on it.\nIt is designed for `general combat`, not for savage or ultimate. Use it carefully.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/RSR_Icon.png",
                 "RepoUrl": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn",
-                "LastUpdate": 1795885896
+                "LastUpdate": 1796098185
             }
         ]
     },
@@ -5332,11 +5332,11 @@
                 "Author": "BigLoopy",
                 "Name": "Sahlad Bar",
                 "InternalName": "SahladBar",
-                "AssemblyVersion": "0.2.0.0",
+                "AssemblyVersion": "0.3.1.0",
                 "Description": "Records your bags, retainers, saddlebags, glamour storage and homes as you visit them, across all your characters. Search everything in one place, spot spare items worth selling (with Universalis prices and troll-listing checks), and see which mounts, minions, orchestrion rolls, emotes, logs and quests you still need.",
                 "DalamudApiLevel": 15,
                 "RepoUrl": "https://github.com/BigLoopy/dalamud-plugins",
-                "LastUpdate": 1796090442
+                "LastUpdate": 1796096903
             }
         ]
     },
@@ -6039,6 +6039,26 @@
                 "IconUrl": "https://raw.githubusercontent.com/BTYRE1916/NunuWindboundBard-FFXIV/master/Assets/windbound-icon.ico",
                 "RepoUrl": "https://github.com/BTYRE1916/NunuWindboundBard-FFXIV",
                 "LastUpdate": 1795181979
+            }
+        ]
+    },
+    {
+        "repo_developer_name": "BubbaCodes",
+        "repo_url": "https://raw.githubusercontent.com/BubbaCodes/AetherVoice/main/repo.json",
+        "repo_source_url": "https://github.com/BubbaCodes/AetherVoice",
+        "repo_name": "AetherVoice",
+        "plugins": [
+            {
+                "Author": "BubbaCodes",
+                "Name": "AetherVoice",
+                "InternalName": "AetherVoice",
+                "AssemblyVersion": "0.1.0.0",
+                "Description": "Read selected chat aloud and translate messages with a configured service.",
+                "DalamudApiLevel": 15,
+                "IconUrl": "https://raw.githubusercontent.com/BubbaCodes/AetherVoice/main/icon.png",
+                "RepoUrl": "https://github.com/BubbaCodes/AetherVoice",
+                "LastUpdate": 1796114152,
+                "is_ai_attributed": true
             }
         ]
     },
@@ -10377,7 +10397,7 @@
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/Drovolon/Pulsar/main/Pulsar/images/icon.png",
                 "RepoUrl": "https://github.com/Drovolon/Pulsar",
-                "LastUpdate": 1788939834
+                "LastUpdate": 1796101924
             }
         ]
     },
@@ -11744,11 +11764,11 @@
                 "Author": "Eros",
                 "Name": "ErosPlugin",
                 "InternalName": "ErosPlugin",
-                "AssemblyVersion": "0.7.2.0",
+                "AssemblyVersion": "0.20.1.0",
                 "Description": "桌面宠物插件：三种落点、帧动画、可下载与导入素材包。附带自绘界面与日间/夜间主题。",
                 "DalamudApiLevel": 15,
                 "RepoUrl": "https://github.com/Eros001377/ErosPet-Releases",
-                "LastUpdate": 1796026291
+                "LastUpdate": 1796108591
             }
         ]
     },
@@ -12326,7 +12346,7 @@
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/exatrines/ReplayLibrary/main/ReplayConverter/Data/plugin-icon.png",
                 "RepoUrl": "https://github.com/exatrines/ReplayLibrary/tree/main/ReplayConverter",
-                "LastUpdate": 1794514345,
+                "LastUpdate": 1796113627,
                 "is_closed_source": true,
                 "is_ai_attributed": true
             },
@@ -12334,12 +12354,12 @@
                 "Author": "mirage",
                 "Name": "Replay Library",
                 "InternalName": "ReplayLibrary",
-                "AssemblyVersion": "0.1.6.0",
+                "AssemblyVersion": "0.1.7.0",
                 "Description": "Records duty replays and manages them per content, with the other replay tools alongside.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/exatrines/ReplayLibrary/main/ReplayLibrary/Data/plugin-icon.png",
                 "RepoUrl": "https://github.com/exatrines/ReplayLibrary/tree/main/ReplayLibrary",
-                "LastUpdate": 1795403044,
+                "LastUpdate": 1796111451,
                 "is_ai_attributed": true
             },
             {
@@ -12618,12 +12638,12 @@
                 "Author": "The Combat Reborn Team",
                 "Name": "BossMod Reborn",
                 "InternalName": "BossModReborn",
-                "AssemblyVersion": "7.5.8.13",
+                "AssemblyVersion": "7.5.8.14",
                 "Description": "A bunch of utilities to simplify boss mechanics",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/BMR_Icon.png",
                 "RepoUrl": "https://github.com/FFXIV-CombatReborn/BossmodReborn",
-                "LastUpdate": 1795917209
+                "LastUpdate": 1796093597
             },
             {
                 "Author": "The Combat Reborn Team",
@@ -12695,12 +12715,12 @@
                 "Author": "The Combat Reborn Team",
                 "Name": "Rotation Solver Reborn",
                 "InternalName": "RotationSolver",
-                "AssemblyVersion": "7.5.8.14",
+                "AssemblyVersion": "7.5.8.15",
                 "Description": "Analyses combat information every frame and finds the best action.\n\nThis means almost all the information available in one frame in combat, including the status of all players in the party, the status of any hostile targets, skill cooldowns, the MP and HP of characters, the location of characters, casting status of the hostile target, combo, combat duration, player level, etc.\nThen, it will highlight the best action on the hot bar, or help you to click on it.\nIt is designed for `general combat`, not for savage or ultimate. Use it carefully.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/RSR_Icon.png",
                 "RepoUrl": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn",
-                "LastUpdate": 1795885896
+                "LastUpdate": 1796098185
             },
             {
                 "Author": "Churin",
@@ -13756,12 +13776,12 @@
                 "Author": "SyntheticG",
                 "Name": "Gearlight",
                 "InternalName": "Gearlight",
-                "AssemblyVersion": "0.1.21.0",
+                "AssemblyVersion": "0.1.22.0",
                 "Description": "A 3D character and armory viewer inspired by modern RPG showcases.\n\n- Preview and equip gearsets in real time, with linked Glamour Plates.\n- Pose your character: portrait poses, emotes, facial expressions and custom .pose files (Brio / Ktisis / Anamnesis).\n- Lighting and camera presets, region artwork backdrops, saved scenes per job and stage undo (Ctrl+Z).\n- PHOTO button: saves a high-resolution PNG of the character without the UI.\n- Dye preview on the 3D stage, try items on the stage, and open the game's dye window for the real thing.\n- BiS tracking (The Balance / XivGear / Etro): stat comparison with what you wear and where you already own each piece.\n- Materia, extraction and repair panels, gear-care warnings, profile and allied society reputation.\n- Native supersampling for jaggy-free characters. Works with Penumbra, Glamourer, Customize+ and Honorific.\n\nOpen with /gearlight; /gearlight <job> opens straight on a job. Optional keyboard shortcut (Alt+C by default) in Settings. UI in English, Japanese, German, French and Brazilian Portuguese.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/GearlightXIV/Gearlight/main/images/icon.png",
                 "RepoUrl": "https://github.com/GearlightXIV/Gearlight",
-                "LastUpdate": 1796086759
+                "LastUpdate": 1796115072
             }
         ]
     },
@@ -15530,12 +15550,12 @@
                 "Author": "Husk & Bone",
                 "Name": "Yassify",
                 "InternalName": "Yassify",
-                "AssemblyVersion": "0.1.5.0",
+                "AssemblyVersion": "0.1.6.0",
                 "Description": "Pick a piece you're wearing (from a Penumbra mod) and give it YAS jiggle copied from the YAS body you have on, with live sliders per area - butt, chest, belly, thighs and more. Choose how it fits: as made, hugging the skin (leggings, bodysuits) or flowy (skirts, dresses). Tops and bottoms made for one Neolithe shape can be refit to another (XS - L, Almond, Hazelnut, Macadamia, Pushup, Neobelly, Buff...). Everything shows on your character live; nothing is written until you press Save, and the old file is backed up first so you can put it back.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/huskandbone/Yassify/main/images/icon.png",
                 "RepoUrl": "https://github.com/huskandbone/Yassify",
-                "LastUpdate": 1796076699,
+                "LastUpdate": 1796096545,
                 "is_ai_attributed": true
             }
         ]
@@ -16090,12 +16110,12 @@
                 "Author": "The Combat Reborn Team (fork by IndividualGather)",
                 "Name": "BossModRebornButBetter",
                 "InternalName": "BossModReborn",
-                "AssemblyVersion": "7.5.8.1304",
+                "AssemblyVersion": "7.5.8.1404",
                 "Description": "An unofficial fork of BossMod Reborn by The Combat Reborn Team: https://github.com/FFXIV-CombatReborn/BossmodReborn\nAll credit for the plugin goes to the original authors.\n\nWhy this fork exists: the official plugin only runs the boss modules built into it. This fork adds a single feature: it also loads boss module DLLs from the CustomModules folder in the plugin's config directory, which can add modules or replace built-in ones. That way custom versions of encounters can be maintained separately instead of in a full fork of the plugin.\n\nEverything else is unchanged. It is rebuilt automatically from every official release.\n\nNot affiliated with or supported by The Combat Reborn Team. Please don't report issues with this fork to them.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/BMR_Icon.png",
                 "RepoUrl": "https://github.com/IndividualGather/BossModRebornButBetter",
-                "LastUpdate": 1795960248,
+                "LastUpdate": 1796094961,
                 "is_ai_attributed": true
             }
         ]
@@ -17129,11 +17149,11 @@
                 "Author": "jake",
                 "Name": "HousingResultRunner",
                 "InternalName": "HousingResultRunner",
-                "AssemblyVersion": "0.4.556.0",
+                "AssemblyVersion": "0.4.560.0",
                 "Description": "Plans housing candidates and assignments, coordinates same-computer clients, performs explicitly armed guarded FC bids, tracks durable bid lifecycles, and records housing evidence.",
                 "DalamudApiLevel": 15,
                 "RepoUrl": "https://github.com/jakeliu/dalamud-repo",
-                "LastUpdate": 1796090054
+                "LastUpdate": 1796098277
             },
             {
                 "Author": "jake",
@@ -18832,12 +18852,12 @@
                 "Author": "kaldigo",
                 "Name": "Aetherloom",
                 "InternalName": "Aetherloom",
-                "AssemblyVersion": "0.1.0.66",
+                "AssemblyVersion": "0.1.0.67",
                 "Description": "Inspect Glamourer designs against the current character's carried and stored equipment.",
                 "DalamudApiLevel": 15,
-                "IconUrl": "https://raw.githubusercontent.com/kaldigo/FFXIVAetherloom/v0.1.0.66/assets/icon.png",
+                "IconUrl": "https://raw.githubusercontent.com/kaldigo/FFXIVAetherloom/v0.1.0.67/assets/icon.png",
                 "RepoUrl": "https://github.com/kaldigo/FFXIVAetherloom",
-                "LastUpdate": 1796092265
+                "LastUpdate": 1796096594
             }
         ]
     },
@@ -19402,7 +19422,7 @@
                 "Author": "Karlin",
                 "Name": "KodakkuAssist",
                 "InternalName": "KodakkuAssist",
-                "AssemblyVersion": "0.6.0.1",
+                "AssemblyVersion": "1.0.0.0",
                 "Description": "Chinese Splatoon equivalent with in-game vfx. Requires Discord verification.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/Karlin-Z/DalamudPlugins/main/plugins/KodakkuAssist/icon.png",
@@ -20921,7 +20941,7 @@
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://puni.sh/api/plugins/icon/34",
                 "RepoUrl": "https://github.com/Jaksuhn/Automaton",
-                "LastUpdate": 1795448689
+                "LastUpdate": 1796075342
             },
             {
                 "Author": "veyn, xan_0",
@@ -20966,19 +20986,19 @@
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://puni.sh/api/plugins/icon/94",
                 "RepoUrl": "https://github.com/PunishXIV/Questionable",
-                "LastUpdate": 1795997456,
+                "LastUpdate": 1796081915,
                 "is_ai_attributed": false
             },
             {
                 "Author": "The Combat Reborn Team",
                 "Name": "Rotation Solver Reborn",
                 "InternalName": "RotationSolver",
-                "AssemblyVersion": "758.14.0.1",
+                "AssemblyVersion": "758.15.0.1",
                 "Description": "Analyses combat information every frame and finds the best action.\n\nThis means almost all the information available in one frame in combat, including the status of all players in the party, the status of any hostile targets, skill cooldowns, the MP and HP of characters, the location of characters, casting status of the hostile target, combo, combat duration, player level, etc.\nThen, it will highlight the best action on the hot bar, or help you to click on it.\nIt is designed for `general combat`, not for savage or ultimate. Use it carefully.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/RSR_Icon.png",
                 "RepoUrl": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn",
-                "LastUpdate": 1795885896
+                "LastUpdate": 1796098185
             },
             {
                 "Author": "Team Wrath",
@@ -20989,7 +21009,7 @@
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://puni.sh/api/plugins/icon/60",
                 "RepoUrl": "https://github.com/PunishXIV/WrathCombo",
-                "LastUpdate": 1795972835,
+                "LastUpdate": 1796074041,
                 "is_ai_attributed": true
             }
         ]
@@ -23758,11 +23778,11 @@
                 "Author": "LunaBelleElite",
                 "Name": "Luna Shopping List",
                 "InternalName": "LunaShoppingList",
-                "AssemblyVersion": "1.0.0.2",
+                "AssemblyVersion": "1.1.0.2",
                 "Description": "Open an Artisan or Allagan Tools crafting list, or one you made in the plugin, and it asks Universalis for current prices. It shows where to buy each item and suggests the plan with the fewest worlds for what you're willing to spend.",
                 "DalamudApiLevel": 15,
                 "RepoUrl": "https://github.com/LunaBelleElite/LunaShoppingList",
-                "LastUpdate": 1795900248
+                "LastUpdate": 1796096306
             },
             {
                 "Author": "LunaBelleElite",
@@ -23786,11 +23806,11 @@
                 "Author": "LunaBelleElite",
                 "Name": "Luna Shopping List",
                 "InternalName": "LunaShoppingList",
-                "AssemblyVersion": "1.1.0.1",
+                "AssemblyVersion": "1.1.0.2",
                 "Description": "Builds a price-optimised shopping list, grouped by world, from an Artisan crafting list using current Universalis prices.",
                 "DalamudApiLevel": 15,
                 "RepoUrl": "https://github.com/LunaBelleElite/LunaShoppingList",
-                "LastUpdate": 1796091922
+                "LastUpdate": 1796096304
             }
         ]
     },
@@ -23846,7 +23866,7 @@
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/Lunarris/LunarRepo/refs/heads/main/icons/AltioIcon.png",
                 "RepoUrl": "https://github.com/Lunarris/Altio",
-                "LastUpdate": 1795677575
+                "LastUpdate": 1796098236
             },
             {
                 "Author": "Lunarris",
@@ -23863,11 +23883,12 @@
                 "Author": "Lunarris",
                 "Name": "Lunar Sync",
                 "InternalName": "LunarSync",
-                "AssemblyVersion": "0.1.0.0",
+                "AssemblyVersion": "0.1.0.1",
                 "Description": "Private Sync service for friends. Will work for others but uknown users will be removed.",
                 "DalamudApiLevel": 15,
+                "IconUrl": "https://raw.githubusercontent.com/Lunarris/LunarRepo/refs/heads/main/icons/LunarSyncIcon.png",
                 "RepoUrl": "https://github.com/Lunarris/LunarSync",
-                "LastUpdate": 1795730149
+                "LastUpdate": 1796098548
             },
             {
                 "Author": "Lunarris",
@@ -24831,12 +24852,12 @@
                 "Author": "Ashe",
                 "Name": "Ashe's Trader",
                 "InternalName": "AsheTrader",
-                "AssemblyVersion": "0.9.0.0",
+                "AssemblyVersion": "0.9.2.0",
                 "Description": "LAN-coordinated transfer jobs with priority recipients, retainer collection and overflow storage, saved progress, character switching, and workshop fuel profiles.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/maryamaahmed1991/AsheTrader/v0.6.1.1/icon.png",
                 "RepoUrl": "https://github.com/maryamaahmed1991/AsheTrader",
-                "LastUpdate": 1796024491
+                "LastUpdate": 1796102536
             }
         ]
     },
@@ -27478,26 +27499,6 @@
     },
     {
         "repo_developer_name": "mr-reeh",
-        "repo_url": "https://raw.githubusercontent.com/mr-reeh/flash/main/repo.json",
-        "repo_source_url": "https://github.com/mr-reeh/flash",
-        "repo_name": "flash",
-        "plugins": [
-            {
-                "Author": "MrReeh",
-                "Name": "Flash",
-                "InternalName": "Flash",
-                "AssemblyVersion": "0.4.0.0",
-                "Description": "Watches for configured emotes and swaps your outfit via Glamourer while (and optionally only while) you're performing them, then reverts back to your normal gear afterward.",
-                "DalamudApiLevel": 15,
-                "IconUrl": "https://raw.githubusercontent.com/mr-reeh/flash/main/images/icon.png",
-                "RepoUrl": "https://github.com/mr-reeh/flash",
-                "LastUpdate": 1788360370,
-                "is_ai_attributed": true
-            }
-        ]
-    },
-    {
-        "repo_developer_name": "mr-reeh",
         "repo_url": "https://raw.githubusercontent.com/mr-reeh/Flash/main/repo.json",
         "repo_source_url": "https://github.com/mr-reeh/Flash",
         "repo_name": "Flash",
@@ -27508,6 +27509,26 @@
                 "InternalName": "Flash",
                 "AssemblyVersion": "0.4.0.0",
                 "Description": "Automatically changes a character's gear via Glamourer to Smallclothes or the Emperor's New Set when specified emotes or combat actions are used, with per-slot control, delay, and duration options, then reverts back to normal gear.",
+                "DalamudApiLevel": 15,
+                "IconUrl": "https://raw.githubusercontent.com/mr-reeh/flash/main/images/icon.png",
+                "RepoUrl": "https://github.com/mr-reeh/flash",
+                "LastUpdate": 1788360370,
+                "is_ai_attributed": true
+            }
+        ]
+    },
+    {
+        "repo_developer_name": "mr-reeh",
+        "repo_url": "https://raw.githubusercontent.com/mr-reeh/flash/main/repo.json",
+        "repo_source_url": "https://github.com/mr-reeh/flash",
+        "repo_name": "flash",
+        "plugins": [
+            {
+                "Author": "MrReeh",
+                "Name": "Flash",
+                "InternalName": "Flash",
+                "AssemblyVersion": "0.4.0.0",
+                "Description": "Watches for configured emotes and swaps your outfit via Glamourer while (and optionally only while) you're performing them, then reverts back to your normal gear afterward.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/mr-reeh/flash/main/images/icon.png",
                 "RepoUrl": "https://github.com/mr-reeh/flash",
@@ -30425,12 +30446,12 @@
                 "Author": "The Combat Reborn Team / NiGuangOwO(本地化&适配) / KanoNoUta(斗兽奇弈支持) / COXOIDA(博兹雅支持)",
                 "Name": "BossMod Reborn",
                 "InternalName": "BossModReborn",
-                "AssemblyVersion": "7.5.8.6",
+                "AssemblyVersion": "7.5.8.13",
                 "Description": "国服本地化版与斗兽版的合并构建，保留国服中文化与全部独有功能（AEAssist 联动、AOE 广播 IPC、PalacePal陷阱刷新等），并包含「斗兽奇弈（驯兽师 / Beastmaster）」的相关副本支持。",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/BMR_Icon.png",
                 "RepoUrl": "https://github.com/FFXIV-CombatReborn/BossmodReborn",
-                "LastUpdate": 1795917209
+                "LastUpdate": 1796093597
             },
             {
                 "Author": "Ottermandias",
@@ -30441,7 +30462,7 @@
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/Ottermandias/Glamourer/main/images/icon.png",
                 "RepoUrl": "https://github.com/noidontwantowork/Glamourer-SP",
-                "LastUpdate": 1796043356,
+                "LastUpdate": 1796105118,
                 "is_ai_attributed": true
             },
             {
@@ -30463,6 +30484,17 @@
                 "DalamudApiLevel": 15,
                 "RepoUrl": "https://github.com/noidontwantowork/OriginalDialogWindow",
                 "LastUpdate": 1796043283
+            },
+            {
+                "Author": "OmegaJackie",
+                "Name": "Relicable",
+                "InternalName": "Relicable",
+                "AssemblyVersion": "1.6.0.8",
+                "Description": "面向国服的黄道古武任务线工具，调度vnavmesh、Bossmod Reborn、Rotation Solver Reborn、Lifestream、AutoDuty、TextAdvance等第三方插件配合。警告：本插件仅能基本完成黄道古武全流程，目前正在优化中，可能会出现各类任务bug，修复可能需要大量时间。",
+                "DalamudApiLevel": 15,
+                "IconUrl": "https://raw.githubusercontent.com/noidontwantowork/Relicable/main/icon.png",
+                "RepoUrl": "https://github.com/noidontwantowork/Relicable",
+                "LastUpdate": 1796104857
             },
             {
                 "Author": "Noidontwantowork",
@@ -30486,12 +30518,12 @@
                 "Author": "The Combat Reborn Team / NiGuangOwO(本地化&适配) / KanoNoUta(斗兽奇弈支持) / COXOIDA(博兹雅支持)",
                 "Name": "BossMod Reborn",
                 "InternalName": "BossModReborn",
-                "AssemblyVersion": "7.5.8.6",
+                "AssemblyVersion": "7.5.8.13",
                 "Description": "国服本地化版与斗兽版的合并构建，保留国服中文化与全部独有功能（AEAssist 联动、AOE 广播 IPC、PalacePal陷阱刷新等），并包含「斗兽奇弈（驯兽师 / Beastmaster）」的相关副本支持。",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/BMR_Icon.png",
                 "RepoUrl": "https://github.com/FFXIV-CombatReborn/BossmodReborn",
-                "LastUpdate": 1795917209
+                "LastUpdate": 1796093597
             },
             {
                 "Author": "Ottermandias",
@@ -30502,7 +30534,7 @@
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/Ottermandias/Glamourer/main/images/icon.png",
                 "RepoUrl": "https://github.com/noidontwantowork/Glamourer-SP",
-                "LastUpdate": 1796043356,
+                "LastUpdate": 1796105118,
                 "is_ai_attributed": true
             },
             {
@@ -30526,6 +30558,17 @@
                 "LastUpdate": 1796043283
             },
             {
+                "Author": "OmegaJackie",
+                "Name": "Relicable",
+                "InternalName": "Relicable",
+                "AssemblyVersion": "1.6.0.8",
+                "Description": "面向国服的黄道古武任务线工具，调度vnavmesh、Bossmod Reborn、Rotation Solver Reborn、Lifestream、AutoDuty、TextAdvance等第三方插件配合。警告：本插件仅能基本完成黄道古武全流程，目前正在优化中，可能会出现各类任务bug，修复可能需要大量时间。",
+                "DalamudApiLevel": 15,
+                "IconUrl": "https://raw.githubusercontent.com/noidontwantowork/Relicable/main/icon.png",
+                "RepoUrl": "https://github.com/noidontwantowork/Relicable",
+                "LastUpdate": 1796104857
+            },
+            {
                 "Author": "Noidontwantowork",
                 "Name": "vnavmesh-tool",
                 "InternalName": "vnavmesh-tool",
@@ -30534,6 +30577,25 @@
                 "DalamudApiLevel": 15,
                 "RepoUrl": "https://github.com/noidontwantowork/vnavmesh-tool",
                 "LastUpdate": 1795006520
+            }
+        ]
+    },
+    {
+        "repo_developer_name": "noidontwantowork",
+        "repo_url": "https://raw.githubusercontent.com/noidontwantowork/Relicable/main/repo.json",
+        "repo_source_url": "https://github.com/noidontwantowork/Relicable",
+        "repo_name": "Relicable",
+        "plugins": [
+            {
+                "Author": "OmegaJackie",
+                "Name": "Relicable",
+                "InternalName": "Relicable",
+                "AssemblyVersion": "1.6.0.8",
+                "Description": "面向国服的黄道古武任务线工具，调度vnavmesh、Bossmod Reborn、Rotation Solver Reborn、Lifestream、AutoDuty、TextAdvance等第三方插件配合。警告：本插件仅能基本完成黄道古武全流程，目前正在优化中，可能会出现各类任务bug，修复可能需要大量时间。",
+                "DalamudApiLevel": 15,
+                "IconUrl": "https://raw.githubusercontent.com/noidontwantowork/Relicable/main/icon.png",
+                "RepoUrl": "https://github.com/noidontwantowork/Relicable",
+                "LastUpdate": 1796104857
             }
         ]
     },
@@ -30552,19 +30614,19 @@
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/NoirYamato/DalamudPlugins/main/icons/mitcue.png",
                 "RepoUrl": "https://github.com/NoirYamato/DalamudPlugins/tree/mitcue",
-                "LastUpdate": 1795978803,
+                "LastUpdate": 1796095327,
                 "is_ai_attributed": true
             },
             {
                 "Author": "Anomek, Noir Yamato",
                 "Name": "NoirMech",
                 "InternalName": "NoirMech",
-                "AssemblyVersion": "0.5.1.17",
+                "AssemblyVersion": "0.5.2.1",
                 "Description": "A modified version of AnoMech by Anomek (https://github.com/anomek/AnoMech) that adds an EU LPDU strat for TOP P2 Party Synergy and a pause for studying mechanics mid-run. Spawns fake party members and bosses client-side so you can practice raid mechanics without a full party. Disable AnoMech while using NoirMech. Source: https://github.com/NoirYamato/DalamudPlugins",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/NoirYamato/DalamudPlugins/main/icons/noirmech.png",
                 "RepoUrl": "https://github.com/NoirYamato/DalamudPlugins",
-                "LastUpdate": 1795978798,
+                "LastUpdate": 1796095323,
                 "is_ai_attributed": true
             }
         ]
@@ -30895,6 +30957,36 @@
         ]
     },
     {
+        "repo_developer_name": "obscure-crescent",
+        "repo_url": "https://raw.githubusercontent.com/obscure-crescent/donkr/main/pluginmaster.json",
+        "repo_source_url": "https://github.com/obscure-crescent/donkr",
+        "repo_name": "donkr",
+        "plugins": [
+            {
+                "Author": "Dorbian",
+                "Name": "Donkr",
+                "InternalName": "HonseFarm.Bridge",
+                "AssemblyVersion": "0.5.79.0",
+                "Description": "Connect your external synchronization accounts to Honse Farm and manage their pairs, permissions and activity in one interface. Install the matching Honse Farm client for integrated synchronization.",
+                "DalamudApiLevel": 15,
+                "IconUrl": "https://raw.githubusercontent.com/obscure-crescent/donkr/main/releases/0.5.79/Donkr-icon.png",
+                "RepoUrl": "https://github.com/obscure-crescent/donkr",
+                "LastUpdate": 1796071882
+            },
+            {
+                "Author": "Astraea",
+                "Name": "Honse Farm",
+                "InternalName": "HonseFarm.Client",
+                "AssemblyVersion": "0.9.87.0",
+                "Description": "This plugin will synchronize your Penumbra mods and current Glamourer state with other paired clients automatically.",
+                "DalamudApiLevel": 15,
+                "IconUrl": "https://raw.githubusercontent.com/obscure-crescent/donkr/main/releases/0.5.79/Honse-icon.png",
+                "RepoUrl": "https://github.com/obscure-crescent/donkr",
+                "LastUpdate": 1796071881
+            }
+        ]
+    },
+    {
         "repo_developer_name": "Odd-Nightsky",
         "repo_url": "https://raw.githubusercontent.com/Odd-Nightsky/portrait-plogon/main/repo.json",
         "repo_source_url": "https://github.com/Odd-Nightsky/portrait-plogon",
@@ -31002,12 +31094,12 @@
                 "Author": "ofnature",
                 "Name": "Charon",
                 "InternalName": "Charon",
-                "AssemblyVersion": "0.1.73",
+                "AssemblyVersion": "0.1.74",
                 "Description": "Auto pillion with smart seat scanning and whitelisted auto group invite. Companion to Daedalus.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/ofnature/Charon/main/images/icon.png",
                 "RepoUrl": "https://github.com/ofnature/Charon",
-                "LastUpdate": 1796092612,
+                "LastUpdate": 1796100529,
                 "is_ai_attributed": true
             }
         ]
@@ -31062,12 +31154,12 @@
                 "Author": "ofnature",
                 "Name": "Odysseus",
                 "InternalName": "Odysseus",
-                "AssemblyVersion": "0.2.30.0",
+                "AssemblyVersion": "0.2.31.0",
                 "Description": "Automated Main Scenario questing. Walks each quest from accept to complete, travels between zones, resolves dialogue, and hands solo instances to BossMod Reborn and dungeons to Theseus. Progress is read back from the game's own quest state, so a crash, logout or reload resumes exactly where it stopped. Every character quests independently; a fleet dashboard shows where each one is. Companion to Daedalus and Theseus.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/ofnature/Odysseus/main/images/icon.png",
                 "RepoUrl": "https://github.com/ofnature/Odysseus",
-                "LastUpdate": 1795727454,
+                "LastUpdate": 1796100515,
                 "is_ai_attributed": true
             }
         ]
@@ -31905,7 +31997,7 @@
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/Etheirys/Brio/main/Resources/Images/BrioIcon.png",
                 "RepoUrl": "https://github.com/Etheirys/Brio",
-                "LastUpdate": 1795963864
+                "LastUpdate": 1796061469
             },
             {
                 "Author": "Risa and Contributors",
@@ -31938,7 +32030,7 @@
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/Ottermandias/Glamourer/main/images/icon.png",
                 "RepoUrl": "https://github.com/Ottermandias/Glamourer",
-                "LastUpdate": 1795911062
+                "LastUpdate": 1795996250
             },
             {
                 "Author": "Anna",
@@ -31960,7 +32052,7 @@
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/ktisis-tools/Ktisis/main/icon.png",
                 "RepoUrl": "https://github.com/ktisis-tools/Ktisis",
-                "LastUpdate": 1795290996
+                "LastUpdate": 1796036913
             },
             {
                 "Author": "kawaii, Glyceri, Minmoose",
@@ -33619,7 +33711,6 @@
                 "AssemblyVersion": "1.0.0.9",
                 "Description": "/pppp to open the UI and go from there. I'll update this when there's more info.",
                 "DalamudApiLevel": 15,
-                "IconUrl": "https://ffxiv.gamerescape.com/w/images/9/97/Little_Flirt_Icon.png",
                 "RepoUrl": "https://github.com/PrittotoPritto/PartyPalsPissUpPlugin",
                 "LastUpdate": 1777927039
             },
@@ -33630,7 +33721,6 @@
                 "AssemblyVersion": "1.0.0.4",
                 "Description": "/Trace to bring up the UI or give it a string to flatten. See Tracery.io for more on what it can do.",
                 "DalamudApiLevel": 15,
-                "IconUrl": "https://ffxiv.gamerescape.com/w/images/9/97/Little_Flirt_Icon.png",
                 "RepoUrl": "https://github.com/PrittotoPritto/TraceryPlugin",
                 "LastUpdate": 1777927240
             }
@@ -33649,7 +33739,6 @@
                 "AssemblyVersion": "1.0.0.3",
                 "Description": "/Trace to bring up the UI or give it a string to flatten. See Tracery.io for more on what it can do.",
                 "DalamudApiLevel": 14,
-                "IconUrl": "https://ffxiv.gamerescape.com/w/images/9/97/Little_Flirt_Icon.png",
                 "RepoUrl": "https://github.com/PrittotoPritto/TraceryPlugin",
                 "LastUpdate": 1777927240
             }
@@ -37514,12 +37603,12 @@
                 "Author": "Rin",
                 "Name": "ReplayToolbox",
                 "InternalName": "ReplayToolbox",
-                "AssemblyVersion": "1.3.4.0",
+                "AssemblyVersion": "1.3.5.0",
                 "Description": "コンテンツリプレイ（A Realm Recorded）のファイルを、プルごとに切り出して共有しやすくします。パッチで再生できなくなった古いリプレイを、今のバージョンで再生できるように変換します。",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/Rin-0617/ReplayToolboxDist/main/images/icon.png",
                 "RepoUrl": "https://github.com/Rin-0617/ReplayToolboxDist",
-                "LastUpdate": 1795880615,
+                "LastUpdate": 1796070182,
                 "is_closed_source": true
             }
         ]
@@ -38698,19 +38787,19 @@
                 "Author": "Enceladeum (HMapSync), modified by 1010",
                 "Name": "HMapSync-CN",
                 "InternalName": "HMSync",
-                "AssemblyVersion": "1.1.4.0",
+                "AssemblyVersion": "1.1.4.1",
                 "Description": "【开发中，未经完整实测】HMapSync（作者 Enceladeum）的修改版：国服适配、场地机关与阶段、布局版本、中文场景名。仅支持国服，不能与原版 HMapSync 同时启用。AGPL-3.0，源码随包发布在同一仓库。",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/Enceladeum/HMapSync/main/images/icon.png",
                 "RepoUrl": "https://github.com/SAD777A/1010/tree/main/HMapSync-CN",
-                "LastUpdate": 1796089946,
+                "LastUpdate": 1796114066,
                 "is_ai_attributed": true
             },
             {
                 "Author": "1010",
                 "Name": "HuntSpawner",
                 "InternalName": "HuntSpawner",
-                "AssemblyVersion": "0.5.2.0",
+                "AssemblyVersion": "0.6.0.0",
                 "Description": "S怪自动触发插件，仍在测试中，支持国服和国际服",
                 "DalamudApiLevel": 15,
                 "RepoUrl": "https://github.com/SAD777A/1010/tree/main/HuntSpawner",
@@ -46551,6 +46640,26 @@
         ]
     },
     {
+        "repo_developer_name": "WafflesWarriors",
+        "repo_url": "https://raw.githubusercontent.com/WafflesWarriors/XIVRolladeck-plugin/master/repo.json",
+        "repo_source_url": "https://github.com/WafflesWarriors/XIVRolladeck-plugin",
+        "repo_name": "XIVRolladeck-plugin",
+        "plugins": [
+            {
+                "Author": "XIV Rolladeck Team",
+                "Name": "XIV Rolladeck",
+                "InternalName": "XIVRolladeck",
+                "AssemblyVersion": "1.4.2.0",
+                "Description": "Track live DJs and venues across Eorzea with real-time updates from XIV Rolladeck.",
+                "DalamudApiLevel": 15,
+                "IconUrl": "https://raw.githubusercontent.com/WafflesWarriors/XIVRolladeck-plugin/master/icon.png",
+                "RepoUrl": "https://github.com/WafflesWarriors/XIVRolladeck-plugin",
+                "LastUpdate": 1775421909,
+                "is_ai_attributed": true
+            }
+        ]
+    },
+    {
         "repo_developer_name": "Waitsnake",
         "repo_url": "https://raw.githubusercontent.com/Waitsnake/NotesPal/main/repo.json",
         "repo_source_url": "https://github.com/Waitsnake/NotesPal",
@@ -48212,9 +48321,9 @@
                 "AssemblyVersion": "1.5.1.0",
                 "Description": "Track live DJs and venues across Eorzea with real-time updates from XIV Rolladeck.",
                 "DalamudApiLevel": 15,
-                "IconUrl": "https://raw.githubusercontent.com/XIVRolladeck/XIVRolladeckPlugin/main/icon.png",
+                "IconUrl": "https://raw.githubusercontent.com/WafflesWarriors/XIVRolladeck-plugin/master/icon.png",
                 "RepoUrl": "https://github.com/XIVRolladeck/XIVRolladeckPlugin",
-                "LastUpdate": 1793412175
+                "LastUpdate": 1796097167
             }
         ]
     },
