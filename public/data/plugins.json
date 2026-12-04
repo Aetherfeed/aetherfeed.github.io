@@ -1180,12 +1180,12 @@
                 "Author": "DhogGPT",
                 "Name": "AI Duty Solver",
                 "InternalName": "ADS",
-                "AssemblyVersion": "2.0.0.38",
+                "AssemblyVersion": "2.0.0.39",
                 "Description": "An attempt to solve a question nobody (but me) asked. Can I make a duty solver that plays nice with multiplayer and can quickly be prepped for a duty with sometimes 0 work?  This involves many new concepts on the backend in the finite state machine such as the ghost system, with ghost clusters, retired ghost clusters, seek eagerness and more.  Please read the manual if I have created it, otherwise please wait for it.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/McVaxius/ADS/main/ADS/images/icon.png",
                 "RepoUrl": "https://github.com/McVaxius/ADS",
-                "LastUpdate": 1796340870,
+                "LastUpdate": 1796345084,
                 "is_ai_attributed": true
             },
             {
@@ -2227,12 +2227,23 @@
                 "Author": "Akzios",
                 "Name": "Foresight",
                 "InternalName": "Foresight",
-                "AssemblyVersion": "1.4.0.0",
+                "AssemblyVersion": "1.4.1.0",
                 "Description": "Raid intelligence & learning companion for FFXIV: smart, role-aware callouts, arena guidance for safe zones and AoEs, mechanic timelines with countdowns, debuff explanations, mitigation reminders, and post-pull death and wipe analysis. A learning tool with no gameplay automation.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/akzios/ffxiv-plugins/main/images/foresight/icon.png",
                 "RepoUrl": "https://github.com/akzios/ffxiv-plugins",
-                "LastUpdate": 1796266077
+                "LastUpdate": 1796350889
+            },
+            {
+                "Author": "Akzios",
+                "Name": "Prospect",
+                "InternalName": "Prospect",
+                "AssemblyVersion": "1.0.1.0",
+                "Description": "Resource intelligence for FFXIV: everything you own across characters and retainers, what it is worth, and how sure that number is. Organizes and declutters your storage, lists, reprices and sells, runs ventures and your free company's submarines, and finds opportunities across the market. It acts when you start something, or on its own only for what you switch on.",
+                "DalamudApiLevel": 15,
+                "IconUrl": "https://raw.githubusercontent.com/akzios/ffxiv-plugins/main/images/prospect/icon.png",
+                "RepoUrl": "https://github.com/akzios/ffxiv-plugins",
+                "LastUpdate": 1796353076
             }
         ]
     },
@@ -3509,7 +3520,7 @@
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/anomek/AnoMech/master/images/icon.png",
                 "RepoUrl": "https://github.com/anomek/AnoMech",
-                "LastUpdate": 1796280379,
+                "LastUpdate": 1796364176,
                 "is_ai_attributed": true
             },
             {
@@ -5779,12 +5790,12 @@
                 "Author": "Boloni",
                 "Name": "Equinox Companion",
                 "InternalName": "EquinoxCompanion",
-                "AssemblyVersion": "0.5.1.661",
+                "AssemblyVersion": "0.5.1.667",
                 "Description": "Records house entries and confirmed tending locally, with optional paired sync to Equinox Journal. English garden menus supported.",
                 "DalamudApiLevel": 15,
-                "IconUrl": "https://raw.githubusercontent.com/boloni96/Equinox-Companion/main/dist/v0.5.1.661/icon.png",
+                "IconUrl": "https://raw.githubusercontent.com/boloni96/Equinox-Companion/main/dist/v0.5.1.667/icon.png",
                 "RepoUrl": "https://github.com/boloni96/Equinox-Companion",
-                "LastUpdate": 1796336241
+                "LastUpdate": 1796362471
             }
         ]
     },
@@ -5890,6 +5901,17 @@
         "plugins": [
             {
                 "Author": "Boxu",
+                "Name": "Cat Tweaks",
+                "InternalName": "CatTweaks",
+                "AssemblyVersion": "1.4.2.0",
+                "Description": "Pull up a chair, grab a warm drink and let Cat look after the little things for you!\n\nCat offers you a cozy bundle of small QoL tweaks that smooth out the bumpy bits of your day and make your general experience more to your liking, so you can spend less time fiddling around and more time enjoying the game.\n\nEverything lives in one friendly menu: switch on what you like, leave the rest, and have fun!",
+                "DalamudApiLevel": 15,
+                "IconUrl": "https://raw.githubusercontent.com/BoxuChan/CatTweaks/main/CatTweaks/assets/icon.png",
+                "RepoUrl": "https://github.com/BoxuChan/CatTweaks",
+                "LastUpdate": 1796348773
+            },
+            {
+                "Author": "Boxu",
                 "Name": "EmoteCounter",
                 "InternalName": "EmoteCounter",
                 "AssemblyVersion": "1.14.0.1",
@@ -5913,34 +5935,34 @@
                 "Author": "Originally by kcuY (Peeping Tim), Edited by BoxuChan",
                 "Name": "Peeping Cat",
                 "InternalName": "PeepingCat",
-                "AssemblyVersion": "2.7.0.0",
+                "AssemblyVersion": "2.8.0.2",
                 "Description": "A different version of Peeping Tim who's just a different Version of Peeping Tom.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/BoxuChan/PeepingCat/master/PeepingCat/assets/logo.png",
                 "RepoUrl": "https://github.com/BoxuChan/PeepingCat",
-                "LastUpdate": 1794794259
+                "LastUpdate": 1796350279
             },
             {
                 "Author": "Boxu",
                 "Name": "PluginList",
                 "InternalName": "PluginList",
-                "AssemblyVersion": "1.0.0.0",
+                "AssemblyVersion": "2.0.0.0",
                 "Description": "A side-bar dock for quick access to plugins, custom commands, and in-game macros.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/BoxuChan/PluginList/master/PluginList/assets/icon.png",
                 "RepoUrl": "https://github.com/BoxuChan/PluginList",
-                "LastUpdate": 1793478685
+                "LastUpdate": 1796344741
             },
             {
                 "Author": "Boxu",
                 "Name": "Skippy",
                 "InternalName": "Skippy",
-                "AssemblyVersion": "2.2.5.0",
+                "AssemblyVersion": "2.3.0.0",
                 "Description": "SkipCutscene was taking too long to update, so here we are",
                 "DalamudApiLevel": 15,
-                "IconUrl": "https://raw.githubusercontent.com/BoxuChan/Skippy/master/Skippy/assets/icon.png",
+                "IconUrl": "https://raw.githubusercontent.com/BoxuChan/Skippy/main/Skippy/assets/icon.png",
                 "RepoUrl": "https://github.com/BoxuChan/Skippy",
-                "LastUpdate": 1793478749
+                "LastUpdate": 1796348810
             }
         ]
     },
@@ -6121,12 +6143,12 @@
                 "Author": "BubbaCodes",
                 "Name": "AetherVoice",
                 "InternalName": "AetherVoice",
-                "AssemblyVersion": "0.1.11.0",
+                "AssemblyVersion": "0.1.12.0",
                 "Description": "Read selected chat aloud and translate messages with a configured service.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/BubbaCodes/AetherVoice/main/icon.png",
                 "RepoUrl": "https://github.com/BubbaCodes/AetherVoice",
-                "LastUpdate": 1796343074,
+                "LastUpdate": 1796366316,
                 "is_ai_attributed": true
             }
         ]
@@ -6141,12 +6163,12 @@
                 "Author": "BubbaCodes",
                 "Name": "DPS Check Buddy",
                 "InternalName": "DPSCheckBuddy",
-                "AssemblyVersion": "0.1.6.0",
+                "AssemblyVersion": "0.1.8.0",
                 "Description": "Track party and alliance damage and healing in a Dalamud window.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/BubbaCodes/DPSCheckBuddy/main/icon.png",
                 "RepoUrl": "https://github.com/BubbaCodes/DPSCheckBuddy",
-                "LastUpdate": 1796343075,
+                "LastUpdate": 1796365555,
                 "is_ai_attributed": true
             }
         ]
@@ -6167,6 +6189,26 @@
                 "IconUrl": "https://raw.githubusercontent.com/BubbaCodes/HouseHuntersEorzea/main/icon.png",
                 "RepoUrl": "https://github.com/BubbaCodes/HouseHuntersEorzea",
                 "LastUpdate": 1796343074,
+                "is_ai_attributed": true
+            }
+        ]
+    },
+    {
+        "repo_developer_name": "BubbaCodes",
+        "repo_url": "https://raw.githubusercontent.com/BubbaCodes/MarketBuddy/main/repo.json",
+        "repo_source_url": "https://github.com/BubbaCodes/MarketBuddy",
+        "repo_name": "MarketBuddy",
+        "plugins": [
+            {
+                "Author": "BubbaCodes",
+                "Name": "Marketboard Tooltip",
+                "InternalName": "MarketBuddy",
+                "AssemblyVersion": "0.1.3.0",
+                "Description": "See Universalis prices for your home world, current world, North America, and Europe.",
+                "DalamudApiLevel": 15,
+                "IconUrl": "https://raw.githubusercontent.com/BubbaCodes/MarketBuddy/main/icon.png",
+                "RepoUrl": "https://github.com/BubbaCodes/MarketBuddy",
+                "LastUpdate": 1796348816,
                 "is_ai_attributed": true
             }
         ]
@@ -6419,11 +6461,11 @@
                 "Author": "CandyApple",
                 "Name": "Slappy & Grabby",
                 "InternalName": "GrabbySlappy",
-                "AssemblyVersion": "0.1.392",
+                "AssemblyVersion": "0.1.476",
                 "Description": "18+ only.\n\nHold your grab key (Alt) and click a character's body: a quick click slaps, holding grabs and pulls - your character reaches out with a hand, and it all jiggles back when you let go.\n\n- Group grab (Ctrl): both cheeks or both breasts at once.\n- Hand lock (L): your hands keep holding after you let go of the mouse.\n- Up / down mirror (.): group grabs move one side up, the other down.\n- Hold someone's hand and walk off: they walk with you, NPCs included.\n- Leashes (/slappy leash): leashes, chains, retractables, handcuffs and more - on NPCs, your own minion, or pairs who accept.\n\nSync: pair with friends using sync codes and you see each other's grabs and leashes. Holding hands, you really walk together - whoever moves last leads. Pairs are always asked first before hand holding or being leashed.\n\nSettings: /slappy",
                 "DalamudApiLevel": 15,
                 "RepoUrl": "https://github.com/CandyAppleUwU/SlappyGrabby",
-                "LastUpdate": 1796325034,
+                "LastUpdate": 1796366251,
                 "is_ai_attributed": true
             }
         ]
@@ -6456,11 +6498,11 @@
                 "Author": "Caraxi",
                 "Name": "Simple Glamour Switcher",
                 "InternalName": "SimpleGlamourSwitcher",
-                "AssemblyVersion": "1.4.0.0",
+                "AssemblyVersion": "1.4.1.3",
                 "Description": "An alternative to using Glamourer for saving and reapplying outfits.\n - Allows for easy switching between multiple character setups.\n - Improved temporary mod settings, applying and reverting changes to individual slots.\n - Improved advanced dye application.\n\nRequires Glamourer and Penumbra, with optional support for Honorific, Simple Heels and Customize+.",
                 "DalamudApiLevel": 15,
                 "RepoUrl": "https://github.com/Caraxi/SimpleGlamourSwitcher",
-                "LastUpdate": 1794124410
+                "LastUpdate": 1796366217
             },
             {
                 "Author": "Caraxi",
@@ -7324,12 +7366,12 @@
                 "Author": "Disco",
                 "Name": "Constantine",
                 "InternalName": "Constantine",
-                "AssemblyVersion": "1.1.0.0",
+                "AssemblyVersion": "1.2.0.0",
                 "Description": "Read-only Dalamud plugin that exports unlocked and cleared FFXIV duties to JSON or syncs them over HTTPS to the FFXIV Dungeon Tracker.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/chockydiscki/Constantine/main/src/Constantine/images/icon.png",
                 "RepoUrl": "https://github.com/chockydiscki/Constantine",
-                "LastUpdate": 1796180893
+                "LastUpdate": 1796350578
             }
         ]
     },
@@ -7515,11 +7557,11 @@
                 "Author": "Clair-songs",
                 "Name": "Gil Ledger",
                 "InternalName": "GilLedger",
-                "AssemblyVersion": "0.1.3.0",
+                "AssemblyVersion": "0.1.6.0",
                 "Description": "A copy of koko's Market Ledger plugin (AGPL-3.0), working with the Gil Ledger site. You plan a run on the site; this plugin carries it out, step by step, by asking the plugins you already use to do the work: Artisan crafts, GatherBuddy Reborn gathers, Lifestream travels and vnavmesh walks. It takes materials from your retainers at a summoning bell, and buys from vendors and on the market board by itself, never above each line's price and never past the gil you agreed to on the site. It stops for combat, duties, cutscenes and anything it didn't expect.\n\nIt also tells the site your job levels, what you hold (bags, crystals, saddlebags, retainers as you open them), and your retainers' listings and sales, so the site can show them.\n\nIt drives your character and spends gil, so use it at your own risk. Needs Artisan, GatherBuddy Reborn, vnavmesh and Lifestream; AutoRetainer and Allagan Tools are optional. Open it with /gilledger.",
                 "DalamudApiLevel": 15,
                 "RepoUrl": "https://github.com/Clair-songs/GilLedger",
-                "LastUpdate": 1796315552,
+                "LastUpdate": 1796357963,
                 "is_ai_attributed": true
             }
         ]
@@ -8067,12 +8109,12 @@
                 "Author": "CrownedPandaXIV",
                 "Name": "XIV Fleet Companion",
                 "InternalName": "XIVFleetCompanion",
-                "AssemblyVersion": "2.7.3.2",
+                "AssemblyVersion": "2.7.4.5",
                 "Description": "Got a massive fleet of submarines? Always struggling to see which ones need upgrades? Wanna see your multi-account fleet at a glance? Give this a try!",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/CrownedPandaXIV/XIVFleetCompanion/master/Data/submarine.png",
                 "RepoUrl": "https://github.com/CrownedPandaXIV/XIVFleetCompanion",
-                "LastUpdate": 1795856544
+                "LastUpdate": 1796360803
             }
         ]
     },
@@ -10596,12 +10638,12 @@
                 "Author": "Drovolon",
                 "Name": "Pulsar",
                 "InternalName": "Pulsar",
-                "AssemblyVersion": "1.0.0.0",
+                "AssemblyVersion": "1.1.0.0",
                 "Description": "A plugin to sync sound files. /pulsar to open config. Requires a compatible sync plugin, like Lightless.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/Drovolon/Pulsar/main/Pulsar/images/icon.png",
                 "RepoUrl": "https://github.com/Drovolon/Pulsar",
-                "LastUpdate": 1796288802
+                "LastUpdate": 1796360425
             }
         ]
     },
@@ -11968,12 +12010,12 @@
                 "Author": "Eros",
                 "Name": "ErosPet",
                 "InternalName": "ErosPet",
-                "AssemblyVersion": "0.20.16.0",
+                "AssemblyVersion": "0.20.17.0",
                 "Description": "采用液态玻璃界面和气泡的像素桌宠插件，支持战斗与过场情境、自定义轮盘和事件动作。各角色拥有独立的好感度、每日任务和台词收藏，卡池与素材包走云端按需下载。",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPet/images/icon.png",
                 "RepoUrl": "https://github.com/Eros001377/ErosPet-Releases",
-                "LastUpdate": 1796314474
+                "LastUpdate": 1796349276
             }
         ]
     },
@@ -12206,7 +12248,7 @@
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/Etheirys/Brio/main/Resources/Images/BrioIcon.png",
                 "RepoUrl": "https://github.com/Etheirys/Brio",
-                "LastUpdate": 1796277566
+                "LastUpdate": 1796366427
             }
         ]
     },
@@ -12441,7 +12483,7 @@
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/EvolvedXIV/lightmouse/main/images/icon.png",
                 "RepoUrl": "https://github.com/EvolvedXIV/lightmouse",
-                "LastUpdate": 1796324075,
+                "LastUpdate": 1796353005,
                 "is_ai_attributed": true
             },
             {
@@ -14798,7 +14840,7 @@
                 "Description": "Replaces the action the game asks about with the best next action from per-job rule packs compiled from a strict-JSON encyclopedia.",
                 "DalamudApiLevel": 15,
                 "RepoUrl": "https://github.com/h1arc/dalamud-plugins",
-                "LastUpdate": 1796175079
+                "LastUpdate": 1796352182
             }
         ]
     },
@@ -15841,12 +15883,12 @@
                 "Author": "Husk & Bone",
                 "Name": "LE-C UI",
                 "InternalName": "LECUI",
-                "AssemblyVersion": "0.3.136.0",
+                "AssemblyVersion": "0.3.143.0",
                 "Description": "LE-C UI (Limsa E-Couple UI) draws the game's HUD again in a look of your choosing: usual, cute (pastels, hearts and sparkles, round corners; six colour sets) or edgy (black, sharp corners, slashes, capitals; six colour sets), each with your own colours, corners, border and little drawings.\n\nEach piece of the HUD has its own switch: the chat box, the party list, the duty list (quests, the duty, FATEs, the duty finder), the job gauge as the game has it (every job's gauge windows, the second one its own piece too), your HP and MP, your target and its target, your focus target, your cast bar, your statuses, the enemy list, the limit gauge and the experience bar. Switched on, LE-C UI draws that piece where the game's own is in your HUD layout and keeps the game's own off the screen; switched off, the game's own is back exactly where it was. Nothing of the game's settings is ever changed: your HUD layouts, configuration, chat settings and keybinds stay exactly as they are, the game's own pieces come back by themselves while the HUD layout editor is open, when you log out and when LE-C UI is disabled, and each update keeps a copy of your LE-C UI settings.\n\nEvery piece is a box over the game that's moved and sized the same way (/lecui place, or the arrows on the settings window's title bar, shows them all: drag one, or its sides; it snaps to the others and the screen's edges; hold Ctrl to move them all together), with how solid its background is, how strongly it's drawn, the shadow under its writing and its size each its own setting. A piece shows when the game would show its own (hidden in cutscenes, by your HUD layout, and so on).\n\nThe party list has the game's job icons (or its framed ones, or the roles), your chocobo's icon, the party's numbers, the leader's crown, the signs over heads, ready check answers, who has the enemy's attention, who's raising whom, the icon of what each member is casting and a mark for what Esuna takes off; it targets on click, opens the game's own menu on right-click and is a mouseover target for your macros. The chat box has its own tabs, your chat colours, names in colours of your choosing (one colour, a colour for each person, or a colour of their own for people you pick), clickable links (map flags, names, other plugins' links), your last lines on Up and Down, and opens when you press Enter, as the game's does; drag its tab row to move it and pull its sides to size it, any time. The duty list opens a quest in the journal on click.\n\nSaved chat (off until you switch it on): your tells, and any other channels you pick, are kept in a text file a day on your computer, never sent anywhere, for as long as you choose; /lecui history reads them back with a search.\n\nTells window (off until you switch it on): your tells in a window of their own, a conversation for each person with a line to answer on, popping up when one comes in (after a fight or a cutscene, not during).\n\n/lecui opens the settings; /lecui place shows, moves and sizes every piece; /lecui history opens saved chat; /lecui tells opens the tells window; /lecui on|off <piece|all>; /lecui usual|cute|edgy.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/huskandbone/lecui-builds/main/icon.png",
                 "RepoUrl": "https://github.com/huskandbone/lecui-builds",
-                "LastUpdate": 1796320117,
+                "LastUpdate": 1796357442,
                 "is_ai_attributed": true
             }
         ]
@@ -17027,9 +17069,9 @@
     },
     {
         "repo_developer_name": "Jackoltrade",
-        "repo_url": "https://raw.githubusercontent.com/Jackoltrade/Better-Controller-Experience-for-FFXIV/main/repo.json",
-        "repo_source_url": "https://github.com/Jackoltrade/Better-Controller-Experience-for-FFXIV",
-        "repo_name": "Better-Controller-Experience-for-FFXIV",
+        "repo_url": "https://raw.githubusercontent.com/Jackoltrade/Better-controller-experience-for-FFXIV/main/repo.json",
+        "repo_source_url": "https://github.com/Jackoltrade/Better-controller-experience-for-FFXIV",
+        "repo_name": "Better-controller-experience-for-FFXIV",
         "plugins": [
             {
                 "Author": "Jackoltrade",
@@ -17047,9 +17089,9 @@
     },
     {
         "repo_developer_name": "Jackoltrade",
-        "repo_url": "https://raw.githubusercontent.com/Jackoltrade/Better-controller-experience-for-FFXIV/main/repo.json",
-        "repo_source_url": "https://github.com/Jackoltrade/Better-controller-experience-for-FFXIV",
-        "repo_name": "Better-controller-experience-for-FFXIV",
+        "repo_url": "https://raw.githubusercontent.com/Jackoltrade/Better-Controller-Experience-for-FFXIV/main/repo.json",
+        "repo_source_url": "https://github.com/Jackoltrade/Better-Controller-Experience-for-FFXIV",
+        "repo_name": "Better-Controller-Experience-for-FFXIV",
         "plugins": [
             {
                 "Author": "Jackoltrade",
@@ -17210,12 +17252,12 @@
                 "Author": "Jacob5800",
                 "Name": "Retainer Pricer",
                 "InternalName": "RetainerPricer",
-                "AssemblyVersion": "0.5.4.47",
+                "AssemblyVersion": "0.5.4.49",
                 "Description": "Automatically price eligible inventory and reprice existing listings one gil below matching competition using Universalis market prices and recent sale history.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/Jacob5800/DalamudPlugins/main/plugins/RetainerPricer/images/icon.png",
                 "RepoUrl": "https://github.com/Jacob5800/DalamudPlugins",
-                "LastUpdate": 1796340577,
+                "LastUpdate": 1796360159,
                 "is_ai_attributed": true
             },
             {
@@ -17460,11 +17502,11 @@
                 "Author": "jake",
                 "Name": "HousingResultRunner",
                 "InternalName": "HousingResultRunner",
-                "AssemblyVersion": "0.4.588.0",
+                "AssemblyVersion": "0.4.594.0",
                 "Description": "Plans housing candidates and assignments, coordinates same-computer clients, performs explicitly armed guarded FC bids, tracks durable bid lifecycles, and records housing evidence.",
                 "DalamudApiLevel": 15,
                 "RepoUrl": "https://github.com/jakeliu/dalamud-repo",
-                "LastUpdate": 1796340169
+                "LastUpdate": 1796361728
             },
             {
                 "Author": "jake",
@@ -18296,11 +18338,11 @@
                 "Author": "Iam Batman",
                 "Name": "Diadem Gatherer",
                 "InternalName": "DiademGatherer",
-                "AssemblyVersion": "0.3.3.0",
+                "AssemblyVersion": "1.0.0.0",
                 "Description": "Gathers a fixed Diadem route natively — finds the real node at each waypoint, flies in on a combined fly/land/walk path, and works the item slots itself. Respects the sequential node chains (a node is always exhausted before moving on, since the next one only spawns then), spends Revisit GP procs on skills, and learns which spots reliably open each node. Handles the whole round trip: leave duty, certify loot at Flotpassant, spend scrips at Enie, repair with dark matter, and re-enter via Aurvael. Includes an Artisan-driven crafting loop for the Skybuilders' collectables. Requires vnavmesh.",
                 "DalamudApiLevel": 15,
                 "RepoUrl": "https://github.com/jshade2710/DiademGatherer",
-                "LastUpdate": 1796331352,
+                "LastUpdate": 1796348634,
                 "is_ai_attributed": true
             }
         ]
@@ -19772,25 +19814,14 @@
                 "is_closed_source": true
             },
             {
-                "Author": "XiYu",
-                "Name": "PixelPerfectEx",
-                "InternalName": "PixelPerfectEx",
-                "AssemblyVersion": "3.0.8.9",
-                "Description": "A plugin that allows you to draw ring and line on player or target.",
-                "DalamudApiLevel": 15,
-                "RepoUrl": "https://github.com/Karlin-Z/DalamudPlugins/tree/main/plugins/PixelPerfectEx",
-                "LastUpdate": 1777792036,
-                "is_closed_source": true
-            },
-            {
                 "Author": "Karlin",
                 "Name": "PvPSelector",
                 "InternalName": "PvPSelector",
-                "AssemblyVersion": "2.1.9.19",
+                "AssemblyVersion": "2.1.9.20",
                 "Description": "A plugin that allows you to select the enemy with the lowest currentHp in your range.",
                 "DalamudApiLevel": 15,
                 "RepoUrl": "https://github.com/Karlin-Z/DalamudPlugins/tree/main/plugins/PvPSelector",
-                "LastUpdate": 1782309089,
+                "LastUpdate": 1796347345,
                 "is_closed_source": true
             }
         ]
@@ -21331,7 +21362,7 @@
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://puni.sh/api/plugins/icon/34",
                 "RepoUrl": "https://github.com/Jaksuhn/Automaton",
-                "LastUpdate": 1796075342
+                "LastUpdate": 1796321119
             },
             {
                 "Author": "veyn, xan_0",
@@ -21371,12 +21402,12 @@
                 "Author": "Liza Carvelli & various contributors",
                 "Name": "Questionable",
                 "InternalName": "Questionable",
-                "AssemblyVersion": "16.0.0.19",
+                "AssemblyVersion": "16.0.0.21",
                 "Description": "A small quest helper plugin designed to automatically do your quests for you where possible. Utilizes navmesh to automatically travel to all quest waypoints and (attempts to) complete all steps along the way (excluding dungeons, single-player duties and combat).\n\nNot all quests are supported.\n\nRequired Plugins: vnavmesh, TextAdvance, Lifestream",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://puni.sh/api/plugins/icon/94",
                 "RepoUrl": "https://github.com/PunishXIV/Questionable",
-                "LastUpdate": 1796247414,
+                "LastUpdate": 1796343742,
                 "is_ai_attributed": false
             },
             {
@@ -23703,12 +23734,12 @@
                 "Author": "Kaliya",
                 "Name": "Phantasmagoria",
                 "InternalName": "Phantasmagoria",
-                "AssemblyVersion": "0.2.0.0",
+                "AssemblyVersion": "0.2.1.1",
                 "Description": "Hosts dress a house with lights, atmosphere and furnishings, and opted-in guests see it together. This is an early testing build.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/Liquidize/PhantasmagoriaPlugin/main/icon.png",
                 "RepoUrl": "https://github.com/Liquidize/PhantasmagoriaPlugin",
-                "LastUpdate": 1796340655
+                "LastUpdate": 1796359042
             }
         ]
     },
@@ -25386,12 +25417,12 @@
                 "Author": "Ashe",
                 "Name": "Ashe's Trader",
                 "InternalName": "AsheTrader",
-                "AssemblyVersion": "0.12.1.0",
+                "AssemblyVersion": "0.12.2.0",
                 "Description": "LAN-coordinated transfer jobs with priority recipients, retainer collection and overflow storage, saved progress, character switching, and workshop fuel profiles.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/maryamaahmed1991/AsheTrader/v0.9.3.1/icon.png",
                 "RepoUrl": "https://github.com/maryamaahmed1991/AsheTrader",
-                "LastUpdate": 1796330850
+                "LastUpdate": 1796354611
             }
         ]
     },
@@ -25792,12 +25823,12 @@
                 "Author": "DhogGPT",
                 "Name": "AI Duty Solver",
                 "InternalName": "ADS",
-                "AssemblyVersion": "2.0.0.38",
+                "AssemblyVersion": "2.0.0.39",
                 "Description": "An attempt to solve a question nobody (but me) asked. Can I make a duty solver that plays nice with multiplayer and can quickly be prepped for a duty with sometimes 0 work?  This involves many new concepts on the backend in the finite state machine such as the ghost system, with ghost clusters, retired ghost clusters, seek eagerness and more.  Please read the manual if I have created it, otherwise please wait for it.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/McVaxius/ADS/main/ADS/images/icon.png",
                 "RepoUrl": "https://github.com/McVaxius/ADS",
-                "LastUpdate": 1796340870,
+                "LastUpdate": 1796345084,
                 "is_ai_attributed": true
             }
         ]
@@ -27580,12 +27611,12 @@
                 "Author": "Mobeilan",
                 "Name": "收艇队列",
                 "InternalName": "SubmarineQueue",
-                "AssemblyVersion": "1.2.6.0",
+                "AssemblyVersion": "1.2.8.0",
                 "Description": "纯AI制作 调用dr收艇模块一键收取可选取的同账号下不同角色艇房的小工具",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/plugins/SubmarineQueue/images/icon.png",
                 "RepoUrl": "https://github.com/Mobeilan/dalamudplugins",
-                "LastUpdate": 1796294027,
+                "LastUpdate": 1796359781,
                 "is_ai_attributed": true
             }
         ]
@@ -34140,12 +34171,12 @@
                 "Author": "PriestKos",
                 "Name": "KosHome",
                 "InternalName": "KosHome",
-                "AssemblyVersion": "1.0.0.5",
+                "AssemblyVersion": "1.0.0.6",
                 "Description": "One home for the PriestKos plugin tools: Aetherpath, Calc14, FrontlineAdvisor, GateAlert, NameplateOffset, Quill14, VenueLedger, Wardrobe14 and WorldClock14 as apps you switch on and off from one window.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/priestkos/KosHome/main/images/icon.png",
                 "RepoUrl": "https://github.com/priestkos/KosHome",
-                "LastUpdate": 1796284469
+                "LastUpdate": 1796357379
             },
             {
                 "Author": "PriestKos",
@@ -34599,14 +34630,25 @@
         "plugins": [
             {
                 "Author": "Boxu",
+                "Name": "Cat Tweaks",
+                "InternalName": "CatTweaks",
+                "AssemblyVersion": "1.4.2.0",
+                "Description": "Pull up a chair, grab a warm drink and let Cat look after the little things for you!\n\nCat offers you a cozy bundle of small QoL tweaks that smooth out the bumpy bits of your day and make your general experience more to your liking, so you can spend less time fiddling around and more time enjoying the game.\n\nEverything lives in one friendly menu: switch on what you like, leave the rest, and have fun!",
+                "DalamudApiLevel": 15,
+                "IconUrl": "https://puni.sh/api/plugins/icon/190",
+                "RepoUrl": "https://github.com/BoxuChan/CatTweaks",
+                "LastUpdate": 1796348773
+            },
+            {
+                "Author": "Boxu",
                 "Name": "Skippy",
                 "InternalName": "Skippy",
-                "AssemblyVersion": "2.2.5.0",
+                "AssemblyVersion": "2.3.0.0",
                 "Description": "Skip all of the Cutscenes that bother you (MSQ Roulette for example) so you can actually play the game!",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://puni.sh/api/plugins/icon/130",
                 "RepoUrl": "https://github.com/BoxuChan/Skippy",
-                "LastUpdate": 1793478749
+                "LastUpdate": 1796348810
             }
         ]
     },
@@ -38452,12 +38494,12 @@
                 "Author": "RootCaster",
                 "Name": "AetherGlyph",
                 "InternalName": "AetherGlyph",
-                "AssemblyVersion": "1.0.0.1",
+                "AssemblyVersion": "0.5.0.0",
                 "Description": "AetherGlyph est un jeu de rôle pour FINAL FANTASY XIV, adapté du Cypher System, qui se joue en jeu avec un seul d20. Ce plugin tient ta fiche et annonce tes jets à ta place.\n\nJOUEUR\n• Fiche de personnage : Voie, Tempérament, Vocation (46 du livre ou sur mesure), Réserves, compétences.\n• Jets d'action, d'attaque et de défense : Difficulté du MJ, facilités à cocher, Effort. Le coût est déduit de tes Réserves et le résultat annoncé dans le canal de ton choix.\n• Code de fiche à partager avec ton MJ.\n\nMAÎTRE DU JEU\n• Scène : une description, puis le jet demandé avec sa Difficulté.\n• Combat : PNJ (PV, Armure, pouvoirs spéciaux, annonces d'attaque) et ordre d'initiative.\n• Fiches des joueurs suivies en direct, notes de séance, rappel des règles.\n\nLe plugin n'écrit dans le chat que lorsque tu cliques sur un bouton, et demande une confirmation avant chaque envoi en /dire.\n\nTOUT EN LOCAL\n• Aucun compte, aucun serveur, aucune inscription : le plugin ne se connecte à rien.\n• Tes fiches, tes notes et tes réglages restent sur ton ordinateur.\n• Le joueur et le MJ s'échangent un simple code de fiche, que le joueur copie et envoie lui-même (par message privé, par exemple). Le MJ le colle dans son plugin.\n• Ensuite, le suivi passe uniquement par ce que chacun écrit dans le chat du jeu.\n\nCommande : /aetherglyph\nCréation de fan gratuite et non officielle, par RootCaster.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/Rootcaster/AetherGlyph/main/images/icon.png",
                 "RepoUrl": "https://github.com/Rootcaster/AetherGlyph",
-                "LastUpdate": 1796332028,
+                "LastUpdate": 1796361150,
                 "is_ai_attributed": true
             }
         ]
@@ -38472,24 +38514,24 @@
                 "Author": "RootCaster",
                 "Name": "AetherGlyph",
                 "InternalName": "AetherGlyph",
-                "AssemblyVersion": "1.0.0.1",
+                "AssemblyVersion": "0.5.0.0",
                 "Description": "AetherGlyph est un jeu de rôle pour FINAL FANTASY XIV, adapté du Cypher System, qui se joue en jeu avec un seul d20. Ce plugin tient ta fiche et annonce tes jets à ta place.\n\nJOUEUR\n• Fiche de personnage : Voie, Tempérament, Vocation (46 du livre ou sur mesure), Réserves, compétences.\n• Jets d'action, d'attaque et de défense : Difficulté du MJ, facilités à cocher, Effort. Le coût est déduit de tes Réserves et le résultat annoncé dans le canal de ton choix.\n• Code de fiche à partager avec ton MJ.\n\nMAÎTRE DU JEU\n• Scène : une description, puis le jet demandé avec sa Difficulté.\n• Combat : PNJ (PV, Armure, pouvoirs spéciaux, annonces d'attaque) et ordre d'initiative.\n• Fiches des joueurs suivies en direct, notes de séance, rappel des règles.\n\nLe plugin n'écrit dans le chat que lorsque tu cliques sur un bouton, et demande une confirmation avant chaque envoi en /dire.\n\nTOUT EN LOCAL\n• Aucun compte, aucun serveur, aucune inscription : le plugin ne se connecte à rien.\n• Tes fiches, tes notes et tes réglages restent sur ton ordinateur.\n• Le joueur et le MJ s'échangent un simple code de fiche, que le joueur copie et envoie lui-même (par message privé, par exemple). Le MJ le colle dans son plugin.\n• Ensuite, le suivi passe uniquement par ce que chacun écrit dans le chat du jeu.\n\nCommande : /aetherglyph\nCréation de fan gratuite et non officielle, par RootCaster. Code écrit avec Claude (Anthropic). Licence MIT.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/Rootcaster/AetherGlyph/main/images/icon.png",
                 "RepoUrl": "https://github.com/Rootcaster/AetherGlyph",
-                "LastUpdate": 1796332041,
+                "LastUpdate": 1796361222,
                 "is_ai_attributed": true
             },
             {
                 "Author": "RootCaster",
                 "Name": "EntreChat",
                 "InternalName": "EntreChat",
-                "AssemblyVersion": "0.1.0.1",
+                "AssemblyVersion": "0.2.0.0",
                 "Description": "Tu fixes la durée de la chorégraphie, puis tu poses des repères sur des lignes de temps. Chaque ligne a un rôle : un texte dans un canal, une emote du jeu, ou un rappel privé en écho (« dans 15 s : va à droite »).\n\nMode répétition : tout s'affiche chez toi seulement, rien n'est envoyé aux autres.\nDépart sur un mot lu dans le chat, pour que tout le groupe parte en même temps.\nCode à copier pour partager la chorégraphie.\n\nCommande : /entrechat ou /echat\nCréation de fan gratuite et non officielle, par RootCaster. Code écrit avec Claude (Anthropic). Licence MIT.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/Rootcaster/EntreChat/main/images/icon.png",
                 "RepoUrl": "https://github.com/Rootcaster/EntreChat",
-                "LastUpdate": 1796338722,
+                "LastUpdate": 1796361993,
                 "is_ai_attributed": true
             }
         ]
@@ -39625,7 +39667,7 @@
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/sadoniaveletoria/velvetdairy/main/VelvetDairy/images/icon.png",
                 "RepoUrl": "https://github.com/sadoniaveletoria/velvetdairy",
-                "LastUpdate": 1796268919,
+                "LastUpdate": 1796351006,
                 "is_ai_attributed": true
             }
         ]
@@ -41664,6 +41706,24 @@
                 "DalamudApiLevel": 15,
                 "RepoUrl": "https://github.com/Skieden/BingoCompanion",
                 "LastUpdate": 1796173047
+            }
+        ]
+    },
+    {
+        "repo_developer_name": "Skieden",
+        "repo_url": "https://raw.githubusercontent.com/Skieden/DeathRoll/main/pluginmaster.json",
+        "repo_source_url": "https://github.com/Skieden/DeathRoll",
+        "repo_name": "DeathRoll",
+        "plugins": [
+            {
+                "Author": "Skieden",
+                "Name": "Death Roll",
+                "InternalName": "DeathRoll",
+                "AssemblyVersion": "1.6.2.0",
+                "Description": "Death Roll, tournaments, Sixfold Requiem, High Noon Roulette and traditional 90-ball Bingo with private tickets, automatic marking and verified player claims.",
+                "DalamudApiLevel": 15,
+                "RepoUrl": "https://github.com/Skieden/DeathRoll",
+                "LastUpdate": 1796348739
             }
         ]
     },
@@ -47475,12 +47535,12 @@
                 "Author": "XIV Rolladeck Team",
                 "Name": "XIV Rolladeck",
                 "InternalName": "XIVRolladeck",
-                "AssemblyVersion": "1.4.2.0",
+                "AssemblyVersion": "1.6.0.0",
                 "Description": "Track live DJs and venues across Eorzea with real-time updates from XIV Rolladeck.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/WafflesWarriors/XIVRolladeck-plugin/master/icon.png",
                 "RepoUrl": "https://github.com/WafflesWarriors/XIVRolladeck-plugin",
-                "LastUpdate": 1775421909,
+                "LastUpdate": 1796366216,
                 "is_ai_attributed": true
             }
         ]
@@ -47672,12 +47732,12 @@
                 "Author": "WayneXXDD",
                 "Name": "Nexus HUD",
                 "InternalName": "WayneComboTimer",
-                "AssemblyVersion": "1.6.4.0",
+                "AssemblyVersion": "1.7.0.0",
                 "Description": "Shows the Simple Tweaks-style HUD countdown. In PvE on Viper, continuously shows the remaining Honed Steel or Honed Reavers duration through all combo steps, including while the starter's highlight is hidden. Use /waynecombo for settings.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/WayneXXDD/ComboTimer/main/assets/icon.png",
                 "RepoUrl": "https://github.com/WayneXXDD/ComboTimer",
-                "LastUpdate": 1796326052
+                "LastUpdate": 1796348654
             },
             {
                 "Author": "UnknownX / WayneXXDD",
@@ -49611,7 +49671,7 @@
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/YasWorks/GardenMinimal/main/images/icon.png",
                 "RepoUrl": "https://github.com/YasWorks/GardenMinimal",
-                "LastUpdate": 1796334862
+                "LastUpdate": 1796352155
             }
         ]
     },
@@ -50548,12 +50608,12 @@
                 "Author": "Lirou Chiken",
                 "Name": "Eorzeas GBAdvance",
                 "InternalName": "EorzeasGBAdvance",
-                "AssemblyVersion": "1.1.0.0",
+                "AssemblyVersion": "1.1.1.0",
                 "Description": "Mostra o emulador mGBA como uma TV no mundo do FFXIV (14, 17, 22 ou 55 polegadas), na frente do seu personagem. Pasta de ROMs propria, pausa com ESC, volume com + e -, suporte a controle, Alt+Tab troca de jogo e o emulador fica escondido perto do relogio. Inclui o mGBA (MPL 2.0) com creditos. Nao inclui jogos.",
                 "DalamudApiLevel": 15,
                 "IconUrl": "https://raw.githubusercontent.com/yurammaruy/EorzeasGBAdvance/main/images/icon.png",
                 "RepoUrl": "https://github.com/yurammaruy/EorzeasGBAdvance",
-                "LastUpdate": 1796167115
+                "LastUpdate": 1796336011
             }
         ]
     },
