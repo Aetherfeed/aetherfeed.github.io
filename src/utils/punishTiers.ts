@@ -20,7 +20,6 @@ const PUNISH_PARTNER_SLUGS = new Set<string>([
     'gid',
     'justbees',
     'vera',
-    'aly',
     'kage',
 ]);
 
@@ -30,18 +29,26 @@ const PUNISH_PARTNER_URL_PATTERNS = [
 ];
 
 const PUNISH_COMMUNITY_SLUGS = new Set<string>([
+    'abe',
+    'aetherlove',
+    'aly',
     'asuna',
     'boxu',
+    'herc',
+    'nainai',
+    'nala',
     'nexai',
+    'oof-games',
+    'raya',
     'spider',
     'vali',
-    'abe',
-    'nala',
-    'aetherlove',
-    'chika',
-    'oof-games',
-    'herc',
 ]);
+
+const PUNISH_COMMUNITY_URL_PATTERNS = [
+    'ffxiv.ohkannaduh.com',
+    'OhKannaDuh/plugins',
+    'Zeffuro/MyDalamudPlugins',
+];
 
 const isPunishHostedUrl = (url: string): boolean => {
     if (!url) return false;
@@ -63,6 +70,10 @@ export const getPunishTier = (repoUrl: string): PunishTier | undefined => {
 
     if (PUNISH_PARTNER_URL_PATTERNS.some((p) => repoUrl.includes(p))) {
         return 'partner';
+    }
+
+    if (PUNISH_COMMUNITY_URL_PATTERNS.some((p) => repoUrl.includes(p))) {
+        return 'community';
     }
 
     const slug = extractPunishSlug(repoUrl);
