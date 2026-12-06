@@ -32,7 +32,7 @@ const WarningBanner: React.FC = () => {
                     animate={{ opacity: 1, y: 0, height: 'auto' }}
                     exit={{ opacity: 0, y: -20, height: 0 }}
                     transition={{ duration: 0.3 }}
-                    className="w-full max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mb-8"
+                    className="w-full max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mb-4"
                 >
                     <div className="relative overflow-hidden rounded-xl bg-amber-50/50 dark:bg-amber-900/10 border border-amber-200 dark:border-amber-700/30 backdrop-blur-xs p-4 shadow-xs">
                         <div className="flex items-start gap-4">

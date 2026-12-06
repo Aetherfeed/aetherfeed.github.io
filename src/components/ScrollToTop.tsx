@@ -49,7 +49,7 @@ const ScrollToTop: React.FC = () => {
                     whileHover={{ scale: 1.1 }}
                     whileTap={{ scale: 0.9 }}
                     onClick={scrollToTop}
-                    className="fixed bottom-8 right-8 z-50 p-3 rounded-2xl bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-400 shadow-lg hover:border-aether-500 dark:hover:border-aether-500 hover:text-aether-600 dark:hover:text-aether-400 hover:shadow-aether-500/20 transition-all duration-300 group"
+                    className="fixed bottom-[max(1.25rem,env(safe-area-inset-bottom,0px))] right-5 sm:bottom-8 sm:right-8 z-50 p-3 rounded-2xl bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-400 shadow-lg hover:border-aether-500 dark:hover:border-aether-500 hover:text-aether-600 dark:hover:text-aether-400 hover:shadow-aether-500/20 transition-[border-color,color,box-shadow] duration-300 group cursor-pointer"
                     aria-label="Scroll to top"
                 >
                     <ArrowUp aria-hidden="true" className="w-6 h-6 group-hover:-translate-y-0.5 transition-transform duration-300" />

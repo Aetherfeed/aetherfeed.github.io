@@ -50,6 +50,8 @@
 
 :root {
   color-scheme: light dark;
+  interpolate-size: allow-keywords;
+  scroll-padding-top: 5rem;
 
   &:has(> head > meta[name="color-scheme"][content="dark"]) {
     color-scheme: dark;
@@ -108,6 +110,11 @@
 body {
   font-family: 'Inter', sans-serif;
   font-size-adjust: from-font;
+  overflow-wrap: break-word;
+}
+
+:where(a, code) {
+  overflow-wrap: anywhere;
 }
 
 h1,
@@ -125,6 +132,61 @@ h6 {
   .animate-float {
     animation: none;
   }
+
+  .plugin-desc-collapsible {
+    transition: none !important;
+  }
+}
+
+/* Container-aware plugin cards & smooth intrinsic-size description expansion */
+.plugin-card {
+  container: plugin-card / inline-size;
+}
+
+.plugin-card-inner {
+  padding: 1.25rem;
+}
+
+@container plugin-card (inline-size < 23rem) {
+  .plugin-card-inner {
+    padding: 1rem;
+  }
+
+  .plugin-card-header {
+    flex-direction: column;
+    gap: 0.625rem;
+  }
+
+  .plugin-card-meta {
+    justify-content: flex-start;
+  }
+}
+
+.plugin-desc-collapsible {
+  block-size: calc(2 * 1.625em);
+  overflow: hidden;
+  transition: block-size 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.plugin-desc-collapsible.is-expanded {
+  block-size: auto;
+}
+
+.plugin-desc-collapsible:not(.is-expanded) {
+  mask-image: linear-gradient(to bottom, black 68%, transparent 100%);
+}
+
+@media (pointer: coarse) {
+  .plugin-card-touch {
+    min-block-size: 2.75rem;
+    min-inline-size: 2.75rem;
+  }
+}
+
+.search-input-clean::-webkit-search-cancel-button,
+.search-input-clean::-webkit-search-decoration {
+  -webkit-appearance: none;
+  appearance: none;
 }
 
 .visually-hidden:where(:not(:focus-within, :active)) {

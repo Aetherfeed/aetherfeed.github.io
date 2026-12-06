@@ -1,11 +1,19 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import Header from './Header';
 import Footer from './Footer';
 import ScrollToTop from './ScrollToTop';
-import { Outlet } from 'react-router-dom';
+import { Outlet, useNavigationType, useSearchParams } from 'react-router-dom';
 
 const Layout: React.FC = () => {
-    const [searchTerm, setSearchTerm] = useState('');
+    const [searchParams] = useSearchParams();
+    const navigationType = useNavigationType();
+    const [searchTerm, setSearchTerm] = useState(() => searchParams.get('q') ?? '');
+
+    useEffect(() => {
+        if (navigationType === 'POP') {
+            setSearchTerm(searchParams.get('q') ?? '');
+        }
+    }, [navigationType, searchParams]);
 
     return (
         <div className="min-h-screen flex flex-col relative overflow-hidden bg-slate-50 dark:bg-void-950 text-slate-900 dark:text-slate-50 transition-colors duration-300">

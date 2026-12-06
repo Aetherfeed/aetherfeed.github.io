@@ -8,6 +8,8 @@ export interface ProcessedPlugin extends Plugin {
     plugin_last_updated_max_ts: number;
     is_closed_source?: boolean;
     is_ai_attributed?: boolean;
+    lang?: string[];
+    mirrors?: number;
     isPunish?: boolean;
     isAetherTek?: boolean;
     punishTier?: PunishTier;

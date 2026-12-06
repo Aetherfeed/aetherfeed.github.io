@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
-import { processPlugins, type ProcessedPlugin } from '../utils/pluginProcessor';
+import { loadCatalog } from '../utils/catalogLoader';
+import type { ProcessedPlugin } from '../utils/pluginProcessor';
 
 export interface Plugin {
     Name: string;
@@ -13,6 +14,7 @@ export interface Plugin {
     IconUrl?: string;
     is_closed_source?: boolean;
     is_ai_attributed?: boolean;
+    lang?: string[];
     _apiLevel?: number;
 }
 
@@ -31,75 +33,35 @@ export const usePlugins = () => {
     const [error, setError] = useState<string | null>(null);
     const [allApiLevels, setAllApiLevels] = useState<number[]>([]);
     const [currentApiLevel, setCurrentApiLevel] = useState(0);
+    const [updatedAt, setUpdatedAt] = useState<number | null>(null);
+    const [availableLanguages, setAvailableLanguages] = useState<string[]>([]);
 
     useEffect(() => {
-        const controller = new AbortController();
+        let active = true;
 
-        const fetchPlugins = async () => {
-            try {
-                const [configResponse, priorityResponse, dalamudResponse] = await Promise.all([
-                    fetch(`${import.meta.env.BASE_URL}data/plugins.json`, { signal: controller.signal }),
-                    fetch(`${import.meta.env.BASE_URL}data/priority-repos.json`, { signal: controller.signal }),
-                    fetch(`${import.meta.env.BASE_URL}data/dalamud-version.json`, { signal: controller.signal })
-                ]);
-
-                if (!configResponse.ok) {
-                    throw new Error('Failed to fetch plugins');
-                }
-
-                const repoData: Repo[] = await configResponse.json();
-                let priorityUrls = new Set<string>();
-
-                if (priorityResponse.ok) {
-                    const priorityData = await priorityResponse.json();
-                    if (Array.isArray(priorityData)) {
-                        priorityUrls = new Set(priorityData);
-                    }
-                }
-
-                let dalamudApiLevel = 0;
-                if (dalamudResponse.ok) {
-                    const dalamudData = await dalamudResponse.json();
-                    if (typeof dalamudData?.apiLevel === 'number') {
-                        dalamudApiLevel = dalamudData.apiLevel;
-                    } else if (typeof dalamudData?.assemblyVersion === 'string') {
-                        const major = parseInt(dalamudData.assemblyVersion.split('.')[0], 10);
-                        if (!Number.isNaN(major)) dalamudApiLevel = major;
-                    } else if (typeof dalamudData?.AssemblyVersion === 'string') {
-                        const major = parseInt(dalamudData.AssemblyVersion.split('.')[0], 10);
-                        if (!Number.isNaN(major)) dalamudApiLevel = major;
-                    }
-                }
-
-                if (controller.signal.aborted) return;
-
-                const { plugins: processedPlugins, allApiLevels: levels } = processPlugins(repoData, priorityUrls);
-                const mergedLevels = [...levels];
-                if (dalamudApiLevel && !mergedLevels.includes(dalamudApiLevel)) {
-                    mergedLevels.push(dalamudApiLevel);
-                }
-                mergedLevels.sort((a, b) => b - a);
-
-                setAllApiLevels(mergedLevels);
-                setPlugins(processedPlugins);
-                setCurrentApiLevel(dalamudApiLevel || levels[0] || 0);
-
-            } catch (err) {
-                if (controller.signal.aborted || (err instanceof DOMException && err.name === 'AbortError')) {
-                    return;
-                }
+        loadCatalog()
+            .then((catalog) => {
+                if (!active) return;
+                setPlugins(catalog.plugins);
+                setAllApiLevels(catalog.allApiLevels);
+                setCurrentApiLevel(catalog.currentApiLevel);
+                setUpdatedAt(catalog.updatedAt);
+                setAvailableLanguages(catalog.availableLanguages);
+            })
+            .catch((err) => {
+                if (!active) return;
                 setError(err instanceof Error ? err.message : 'An unknown error occurred');
-            } finally {
-                if (!controller.signal.aborted) {
+            })
+            .finally(() => {
+                if (active) {
                     setLoading(false);
                 }
-            }
+            });
+
+        return () => {
+            active = false;
         };
-
-        fetchPlugins();
-
-        return () => controller.abort();
     }, []);
 
-    return { plugins, loading, error, allApiLevels, currentApiLevel };
+    return { plugins, loading, error, allApiLevels, currentApiLevel, updatedAt, availableLanguages };
 };

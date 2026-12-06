@@ -13,6 +13,7 @@ interface PluginCardProps {
     isDescriptionExpanded: boolean;
     rowIndex: number;
     onToggleDescription: (rowIndex: number) => void;
+    onAuthorClick?: (author: string) => void;
     deferRendering?: boolean;
 }
 
@@ -87,6 +88,7 @@ const PluginCard: React.FC<PluginCardProps> = ({
     isDescriptionExpanded,
     rowIndex,
     onToggleDescription,
+    onAuthorClick,
     deferRendering = false
 }) => {
     const installUrl = plugin._repo.repo_url;
@@ -155,14 +157,14 @@ const PluginCard: React.FC<PluginCardProps> = ({
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.18, ease: 'easeOut' }}
             className={clsx(
-                'group relative flex flex-col bg-white/80 dark:bg-slate-900/60 backdrop-blur-xs border border-slate-200 dark:border-slate-800 rounded-2xl overflow-hidden hover:border-aether-500/50 dark:hover:border-aether-500/50 transition-all duration-300 h-full shadow-xs hover:shadow-md',
+                'plugin-card group relative flex flex-col min-w-0 bg-white/80 dark:bg-slate-900/60 backdrop-blur-xs border border-slate-200 dark:border-slate-800 rounded-2xl overflow-hidden hover:border-aether-500/50 dark:hover:border-aether-500/50 transition-[border-color,box-shadow] duration-300 h-full shadow-xs hover:shadow-md',
                 deferRendering && 'plugin-card-deferred'
             )}
         >
-            <div className="p-5 flex flex-col grow">
+            <div className="plugin-card-inner flex flex-col grow min-w-0">
                 {/* Header: Title & Meta */}
-                <div className="flex justify-between items-start mb-3">
-                    <div className="flex items-start gap-3 min-w-0">
+                <div className="plugin-card-header flex justify-between items-start gap-3 mb-3 min-w-0">
+                    <div className="flex flex-1 items-start gap-3 min-w-0">
                         {showIcon && (
                             <span className="flex items-center justify-center w-10 h-10 rounded-[9px] shrink-0 overflow-hidden bg-[rgba(120,145,185,0.12)] border border-[rgba(150,170,205,0.06)]">
                                 {showImg ? (
@@ -186,8 +188,8 @@ const PluginCard: React.FC<PluginCardProps> = ({
                                 )}
                             </span>
                         )}
-                        <div className="min-w-0">
-                            <h3 className="text-lg font-bold text-slate-900 dark:text-slate-100 leading-tight group-hover:text-aether-600 dark:group-hover:text-aether-400 transition-colors">
+                        <div className="min-w-0 flex-1">
+                            <h3 className="text-lg font-bold text-slate-900 dark:text-slate-100 leading-tight [overflow-wrap:anywhere] group-hover:text-aether-600 dark:group-hover:text-aether-400 transition-colors">
                                 {plugin.Name}
                                 {versionLabel && (
                                     <span
@@ -198,14 +200,25 @@ const PluginCard: React.FC<PluginCardProps> = ({
                                     </span>
                                 )}
                             </h3>
-                            <div className="flex items-center gap-1 mt-1 text-xs text-slate-500 dark:text-slate-400">
+                            <div className="flex flex-wrap items-center gap-x-1 mt-1 text-xs text-slate-500 dark:text-slate-400 min-w-0">
                                 <span>by</span>
-                                <span className="font-medium text-slate-700 dark:text-slate-300">{plugin.Author || 'Unknown'}</span>
+                                {plugin.Author && onAuthorClick ? (
+                                    <button
+                                        type="button"
+                                        onClick={() => onAuthorClick(plugin.Author)}
+                                        title={`Search plugins by ${plugin.Author}`}
+                                        className="font-medium text-slate-700 dark:text-slate-300 hover:text-aether-600 dark:hover:text-aether-400 hover:underline underline-offset-2 transition-colors break-words min-w-0 text-left cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-aether-500 rounded-xs"
+                                    >
+                                        {plugin.Author}
+                                    </button>
+                                ) : (
+                                    <span className="font-medium text-slate-700 dark:text-slate-300 break-words min-w-0">{plugin.Author || 'Unknown'}</span>
+                                )}
                             </div>
                         </div>
                     </div>
 
-                    <div className="flex items-center gap-2">
+                    <div className="plugin-card-meta flex shrink-0 flex-wrap items-center justify-end gap-2">
                         {/* API Badges */}
                         {plugin.plugin_api_levels_array.slice(0, 2).map((level) => (
                             <div key={level} className={`shrink-0 px-2 py-0.5 rounded-sm text-[10px] font-bold uppercase tracking-wider border ${getApiBadgeColor(level, maxApiLevel)}`}>
@@ -230,12 +243,13 @@ const PluginCard: React.FC<PluginCardProps> = ({
                 </div>
 
                 {/* Description */}
-                <div className="mb-4 grow">
+                <div className="mb-4 grow min-w-0">
                     <p
                         id={descId}
                         className={clsx(
-                            'text-slate-600 dark:text-slate-300 text-sm leading-relaxed text-pretty',
-                            !isDescriptionExpanded && 'line-clamp-2'
+                            'text-slate-600 dark:text-slate-300 text-sm leading-relaxed text-pretty break-words',
+                            hasLongDescription && 'plugin-desc-collapsible',
+                            hasLongDescription && isDescriptionExpanded && 'is-expanded'
                         )}
                     >
                         {descriptionText}
@@ -244,7 +258,7 @@ const PluginCard: React.FC<PluginCardProps> = ({
                         <button
                             type="button"
                             onClick={() => onToggleDescription(rowIndex)}
-                            className="mt-2 inline-flex items-center gap-1 text-xs font-semibold text-aether-600 hover:text-aether-500 dark:text-aether-400 dark:hover:text-aether-300 transition-colors"
+                            className="plugin-card-touch mt-1.5 inline-flex items-center gap-1 py-1 text-xs font-semibold text-aether-600 hover:text-aether-500 dark:text-aether-400 dark:hover:text-aether-300 transition-colors cursor-pointer"
                             aria-expanded={isDescriptionExpanded}
                             aria-controls={descId}
                         >
@@ -252,15 +266,15 @@ const PluginCard: React.FC<PluginCardProps> = ({
                             <span className="visually-hidden"> about {pluginName}</span>
                             <ChevronDown
                                 aria-hidden="true"
-                                className={clsx('h-3.5 w-3.5 transition-transform', isDescriptionExpanded && 'rotate-180')}
+                                className={clsx('h-3.5 w-3.5 transition-transform duration-200', isDescriptionExpanded && 'rotate-180')}
                             />
                         </button>
                     )}
                 </div>
 
                 {/* Footer: Actions & Repo Info */}
-                <div className="mt-auto pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between gap-3">
-                    <div className="flex items-center gap-2">
+                <div className="mt-auto pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center justify-between gap-2.5">
+                    <div className="flex flex-wrap items-center gap-2 min-w-0">
                         {/* Install Button Group */}
                         {installUrl && (
                             <div className="flex items-center rounded-lg shadow-xs bg-slate-900 dark:bg-white">
@@ -268,10 +282,10 @@ const PluginCard: React.FC<PluginCardProps> = ({
                                     href={installUrl}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-l-lg text-white dark:text-slate-900 text-xs font-semibold hover:bg-aether-600 dark:hover:bg-aether-200 transition-colors"
+                                    className="plugin-card-touch flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-l-lg text-white dark:text-slate-900 text-xs font-semibold hover:bg-aether-600 dark:hover:bg-aether-200 transition-colors"
                                     title="Open Repository"
                                 >
-                                    <ExternalLink aria-hidden="true" className="w-3.5 h-3.5" />
+                                    <ExternalLink aria-hidden="true" className="w-3.5 h-3.5 shrink-0" />
                                     <span>Repository</span>
                                     <span className="visually-hidden"> for {pluginName}</span>
                                 </a>
@@ -282,7 +296,7 @@ const PluginCard: React.FC<PluginCardProps> = ({
                                         onClick={handleCopy}
                                         data-copied={copyState === 'copied' ? '' : undefined}
                                         data-failed={copyState === 'failed' ? '' : undefined}
-                                        className="flex items-center justify-center min-w-7 min-h-7 px-2 py-1.5 rounded-r-lg text-white dark:text-slate-900 hover:bg-aether-600 dark:hover:bg-aether-200 transition-colors"
+                                        className="plugin-card-touch flex items-center justify-center min-w-7 min-h-7 px-2 py-1.5 rounded-r-lg text-white dark:text-slate-900 hover:bg-aether-600 dark:hover:bg-aether-200 transition-colors cursor-pointer"
                                         aria-label={`Copy repository URL for ${pluginName}`}
                                         title="Copy Repository URL"
                                     >
@@ -334,7 +348,7 @@ const PluginCard: React.FC<PluginCardProps> = ({
                                 href={sourceUrl}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="inline-flex items-center justify-center p-1.5 rounded-lg transition-colors text-slate-400 hover:text-aether-500 hover:bg-slate-50 dark:hover:bg-slate-800"
+                                className="plugin-card-touch inline-flex items-center justify-center p-1.5 rounded-lg transition-colors text-slate-400 hover:text-aether-500 hover:bg-slate-50 dark:hover:bg-slate-800"
                                 aria-label={`View source for ${pluginName}`}
                                 title="View Source"
                             >
@@ -368,13 +382,13 @@ const PluginCard: React.FC<PluginCardProps> = ({
                     </div>
 
                     {(plugin.discordUrl || tier || plugin.isAetherTek) && (
-                        <div className="flex items-center gap-2">
+                        <div className="flex flex-wrap items-center gap-2 shrink-0">
                             {plugin.discordUrl && (
                                 <a
                                     href={plugin.discordUrl}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="flex items-center justify-center w-8 h-8 rounded-lg transition-colors text-slate-400 hover:text-[#5865F2] hover:bg-slate-50 dark:hover:bg-slate-800"
+                                    className="plugin-card-touch flex items-center justify-center w-8 h-8 rounded-lg transition-colors text-slate-400 hover:text-[#5865F2] hover:bg-slate-50 dark:hover:bg-slate-800"
                                     aria-label={`Join Discord server for ${pluginName}`}
                                     title="Join Discord Server"
                                 >
